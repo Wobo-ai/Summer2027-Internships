@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,352 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Nov 28, 2026, 2:54 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,350 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Nov 28, 2026, 3:14 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (299) · [AI and ML](#ai-and-ml-internships) (182) · [Data](#data-internships) (147) · [Security](#security-internships) (57) · [Product and design](#product-and-design-internships) (89) · [Hardware](#hardware-internships) (394) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (184) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (298) · [AI and ML](#ai-and-ml-internships) (182) · [Data](#data-internships) (147) · [Security](#security-internships) (57) · [Product and design](#product-and-design-internships) (89) · [Hardware](#hardware-internships) (393) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (184) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -311,7 +311,6 @@
 | **Inversion** | Avionics Embedded Software Engineer - Summer Internship 2027 | Playa Vista, CA | \$38 to \$41/hr | Oct&nbsp;15 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/kyych1hss/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/kyych1hss/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Quest Analytics** | Software Engineer Intern - C#, ASP.NET - Summer 2027 in Kansas City | Overland Park, KS |  | Oct&nbsp;15 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rsoys8dyb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rsoys8dyb/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **RTX** | Summer 2027 RF Systems Engineer Intern - Onsite | Fort Wayne, IN | \$37K to \$82K/yr | Oct&nbsp;14 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/ktjqznlfz/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ktjqznlfz/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Figure** | Embedded Software Engineering Intern, Platform | San Jose, CA | \$40 to \$45/hr | Oct&nbsp;14 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/kosmm071a/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/kosmm071a/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
@@ -1215,7 +1214,6 @@
 | **Ingredion** | Process Engineer Intern | Salem, OR |  | Oct&nbsp;14 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/kzypf4g9i/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/kzypf4g9i/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Dover** | Intern, Controls Engineering | Conyers, GA |  | Oct&nbsp;14 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s2gnxd3gx/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s2gnxd3gx/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **AeroVironment** | Electrical Engineer Intern | Pottstown, PA |  | Oct&nbsp;14 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/l26mbmhdk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/l26mbmhdk/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Skydio** | Process Engineering Intern - Summer 2027 | San Mateo, CA (remote) | \$41 to \$53/hr | Oct&nbsp;14 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/ktco78o1q/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ktco78o1q/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
