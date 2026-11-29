@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,326 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Nov 29, 2026, 2:44 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,327 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Nov 29, 2026, 3:33 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (296) · [AI and ML](#ai-and-ml-internships) (177) · [Data](#data-internships) (145) · [Security](#security-internships) (55) · [Product and design](#product-and-design-internships) (85) · [Hardware](#hardware-internships) (388) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (180) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (296) · [AI and ML](#ai-and-ml-internships) (177) · [Data](#data-internships) (145) · [Security](#security-internships) (56) · [Product and design](#product-and-design-internships) (85) · [Hardware](#hardware-internships) (388) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (180) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -652,6 +652,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Columbia University** | Pre-College Instructor, Ethical Hacking and Cybersecurity (On-Campus), Summer 2027 🎓 | New York City, NY |  | Nov&nbsp;28 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/tcchy0att/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tcchy0att/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Search Jobs - INL Professional** | Cybersecurity Awareness Program Intern - Summer 2027 | Idaho Falls, ID | \$27 to \$32/hr | Nov&nbsp;26 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/t06yw7o5p/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/t06yw7o5p/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Cyber-Informed Engineering - Engineering Use Case and Model Development Intern - Summer 2027 | Idaho Falls, ID | \$27 to \$41/hr | Nov&nbsp;26 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/t06yvxbjc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/t06yvxbjc/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Coinbase** | Security Engineer Intern | NY (hybrid) | \$60/hr | Nov&nbsp;25 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/szvk9nhad/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/szvk9nhad/?utm_source=github&utm_medium=list&utm_campaign=internships) |
