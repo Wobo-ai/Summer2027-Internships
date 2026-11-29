@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,329 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Nov 29, 2026, 12:52 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,328 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Nov 29, 2026, 1:55 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (297) · [AI and ML](#ai-and-ml-internships) (178) · [Data](#data-internships) (146) · [Security](#security-internships) (55) · [Product and design](#product-and-design-internships) (85) · [Hardware](#hardware-internships) (388) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (180) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (296) · [AI and ML](#ai-and-ml-internships) (178) · [Data](#data-internships) (146) · [Security](#security-internships) (55) · [Product and design](#product-and-design-internships) (85) · [Hardware](#hardware-internships) (388) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (180) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -56,7 +56,6 @@
 | **Rockwell Automation** | Intern, Software Engineer | Milwaukee, WI (hybrid) | \$22 to \$32/hr | Nov&nbsp;22 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/sn2jpsm4b/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sn2jpsm4b/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Motorola Solutions** | Mission Critical Networks Software Engineer - Summer 2027 Internship | Schaumburg, IL |  | Nov&nbsp;22 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/sn08rml37/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sn08rml37/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Leidos** | Software Engineering Intern <kbd>clearance</kbd> | Arlington, VA | \$48K to \$87K/yr | Nov&nbsp;22 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/snekkm3rn/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/snekkm3rn/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **KLA** | Software Engineering Intern | Milpitas, CA | \$37 to \$49/hr | Nov&nbsp;22 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/snsk8iovh/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/snsk8iovh/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Jabil** | IT Programmer Analyst Intern | Florence, KY |  | Nov&nbsp;22 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/sro916m6l/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sro916m6l/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **HP IQ** | Personal Systems Engineering Internship | Spring, TX | \$29 to \$35/hr | Nov&nbsp;22 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/so7fy536o/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/so7fy536o/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Neros Technologies** | Firmware/Embedded Software Engineer Intern - Summer 2027 | Torrance, CA | \$55/hr | Nov&nbsp;21 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/slh5dn1sr/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/slh5dn1sr/?utm_source=github&utm_medium=list&utm_campaign=internships) |
