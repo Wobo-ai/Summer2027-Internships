@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,324 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Nov 29, 2026, 12:54 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,322 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Nov 29, 2026, 1:50 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (294) · [AI and ML](#ai-and-ml-internships) (177) · [Data](#data-internships) (145) · [Security](#security-internships) (56) · [Product and design](#product-and-design-internships) (84) · [Hardware](#hardware-internships) (388) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (180) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (293) · [AI and ML](#ai-and-ml-internships) (177) · [Data](#data-internships) (145) · [Security](#security-internships) (56) · [Product and design](#product-and-design-internships) (84) · [Hardware](#hardware-internships) (387) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (180) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -286,7 +286,6 @@
 | **Aptiv** | Software Development Intern | Troy, MI |  | Oct&nbsp;21 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/mf305ef5q/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/mf305ef5q/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Metalenz** | Camera Software Intern | Boston, MA |  | Oct&nbsp;21 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/m90nn688a/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/m90nn688a/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Rhoda AI** | Software Engineer Intern, Inference | Mountain View, CA |  | Oct&nbsp;20 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/m08b7ktfd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/m08b7ktfd/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Zillow** | Software Development Engineer - Intern | Seattle, WA (remote) | \$104K to \$166K/yr | Oct&nbsp;20 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/meh5kqjec/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/meh5kqjec/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Micron Technology** | Intern - RDA Application Engineer | Boise, ID |  | Oct&nbsp;20 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/m7ubg899h/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/m7ubg899h/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Skydio** | Mobile Software Engineer Intern - Summer 2027 | San Mateo, CA (hybrid) | \$47 to \$58/hr | Oct&nbsp;20 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/m8dnpx9gn/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/m8dnpx9gn/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **RTX** | Co-op: Systems Engineering Co-op (Summer-Fall 2027) - Onsite | Cedar Rapids, IA | \$37K to \$82K/yr | Oct&nbsp;19 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/m900pw619/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/m900pw619/?utm_source=github&utm_medium=list&utm_campaign=internships) |
@@ -1191,7 +1190,6 @@
 | ↳ | Optical Engineering Intern | Ann Arbor, MI | \$26 to \$47/hr | Oct&nbsp;15 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/l1babl03x/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/l1babl03x/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Entrust** | Mechanical CAD Designer Internship | Shakopee, MN | \$20 to \$25/hr | Oct&nbsp;15 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/l9vx74cca/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/l9vx74cca/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Inversion** | Avionics Mechanical Engineer - Summer Internship 2027 | Playa Vista, CA | \$38 to \$41/hr | Oct&nbsp;15 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/kyycimmxm/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/kyycimmxm/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Commonwealth Fusion Systems** | Intern - Controls Engineer - Summer 2027 | Milpitas, CA |  | Oct&nbsp;15 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/kzdihkrxi/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/kzdihkrxi/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
