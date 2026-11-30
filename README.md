@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,288 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Nov 30, 2026, 3:45 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,290 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Nov 30, 2026, 3:57 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (289) · [AI and ML](#ai-and-ml-internships) (173) · [Data](#data-internships) (141) · [Security](#security-internships) (56) · [Product and design](#product-and-design-internships) (84) · [Hardware](#hardware-internships) (378) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (167) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (289) · [AI and ML](#ai-and-ml-internships) (173) · [Data](#data-internships) (142) · [Security](#security-internships) (56) · [Product and design](#product-and-design-internships) (84) · [Hardware](#hardware-internships) (379) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (167) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -490,6 +490,7 @@
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | **SCOR** | Data Science Intern | Charlotte, NC (hybrid) | \$22 to \$24/hr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/tguogr1ls/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tguogr1ls/?utm_source=github&utm_medium=list&utm_campaign=internships) |
+| **Travelers** | Data Science Leadership Development Program (DSLDP) Intern 🎓 | Hartford, CT (hybrid) | \$36 to \$46/hr | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/tickyjgkm/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tickyjgkm/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **S&T Bank** | Intern- Analytics- Consumer Banking | Main | \$15 to \$22/hr | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/tgv20r5ti/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tgv20r5ti/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Intern- Analytics- Commercial Banking | Main | \$15 to \$22/hr | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/tgv1zamxc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tgv1zamxc/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Live Nation Entertainment** | Strategy and Analytics Intern | Beverly Hills, CA | \$17 to \$20/hr | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/ti7gwx64s/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ti7gwx64s/?utm_source=github&utm_medium=list&utm_campaign=internships) |
@@ -792,6 +793,7 @@
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | **Search Jobs - INL Professional** | Mechanical Engineering Intern - Summer 2027 | Idaho Falls, ID | \$27 to \$41/hr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/th5czew2t/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/th5czew2t/?utm_source=github&utm_medium=list&utm_campaign=internships) |
+| **Dematic** | Controls Engineering Intern | Grand Rapids, MI | \$20 to \$29/hr | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/ticw5tt4b/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ticw5tt4b/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Centrus Energy** | Engineering Intern (Mechanical & Electrical) - Summer 2027 | Piketon, OH | \$23 to \$25/hr | Nov&nbsp;26 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/t06yyyij3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/t06yyyij3/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Stantec** | Mechanical Engineering Intern - Buildings (Summer 2027) | Seattle, WA +6 |  | Nov&nbsp;26 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/syuvj94r7/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/syuvj94r7/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Electrical Engineering Intern - Buildings (Summer 2027) | Seattle, WA +4 |  | Nov&nbsp;26 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/syuviqdkd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/syuviqdkd/?utm_source=github&utm_medium=list&utm_campaign=internships) |
