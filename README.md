@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,298 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Nov 30, 2026, 3:28 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,297 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Nov 30, 2026, 3:28 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (290) · [AI and ML](#ai-and-ml-internships) (176) · [Data](#data-internships) (140) · [Security](#security-internships) (56) · [Product and design](#product-and-design-internships) (83) · [Hardware](#hardware-internships) (380) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (173) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (290) · [AI and ML](#ai-and-ml-internships) (176) · [Data](#data-internships) (140) · [Security](#security-internships) (56) · [Product and design](#product-and-design-internships) (83) · [Hardware](#hardware-internships) (380) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (172) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -1352,7 +1352,6 @@
 | **Bosch** | Software Engineering Co-Op - Spring 2027 | Fountain Inn, SC |  | Oct&nbsp;19 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/lwk8huu8v/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/lwk8huu8v/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Ameren** | Power Emphasis Electrical Engineering Co-Op | St. Louis, MO | \$21 to \$30/hr | Oct&nbsp;18 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/lq5cswwq5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/lq5cswwq5/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **First Solar** | Intern- Manufacturing Engineering - Integration (Spring 2027) | Perrysburg, OH | \$22 to \$25/hr | Oct&nbsp;17 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/l2lki21cc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/l2lki21cc/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Rennscot MFG** | Subtractive Manufacturing Engineering Co-Op - Spring 2027 | Woburn, MA |  | Oct&nbsp;16 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/l1y7sff3w/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/l1y7sff3w/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
