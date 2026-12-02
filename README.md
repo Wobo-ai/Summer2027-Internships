@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,286 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 2, 2026, 4:50 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,287 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 2, 2026, 5:48 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (297) · [AI and ML](#ai-and-ml-internships) (178) · [Data](#data-internships) (140) · [Security](#security-internships) (57) · [Product and design](#product-and-design-internships) (83) · [Hardware](#hardware-internships) (377) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (154) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (297) · [AI and ML](#ai-and-ml-internships) (178) · [Data](#data-internships) (141) · [Security](#security-internships) (57) · [Product and design](#product-and-design-internships) (83) · [Hardware](#hardware-internships) (377) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (154) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -508,6 +508,7 @@
 | **WM** | Data Science Intern | Franklin, TN |  | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/tmd8znz1l/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tmd8znz1l/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Bandwidth** | Data Platform Engineer Intern - Summer 2027 | Raleigh, NC |  | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/tlui9vb4x/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tlui9vb4x/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Federal Home Loan Bank of Indianapolis** | Analytics Engineer Intern | Indianapolis, IN |  | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/tnz86yngk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tnz86yngk/?utm_source=github&utm_medium=list&utm_campaign=internships) |
+| **CVS Health** | Analytics Consulting Services Corporate Internship – Summer 2027 (Undergraduate) | Northbrook, IL (hybrid) | \$25 to \$26/hr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/tquk6o4qc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tquk6o4qc/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Crane Company** | Intern Data Analytics - IT programs | Lynnwood, WA | \$25 to \$30/hr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/tncdt8c5n/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tncdt8c5n/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Centene** | Pharmacy Services Data Analytics Undergraduate Summer Intern | Remote (US) | \$18 to \$26/hr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/tnctm423k/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tnctm423k/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Zoox** | PhD Data Scientist Intern \[Summer 2027\] 🎓 | Foster City, CA (hybrid) | \$9K to \$11K/mo | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/tldaijc6x/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tldaijc6x/?utm_source=github&utm_medium=list&utm_campaign=internships) |
