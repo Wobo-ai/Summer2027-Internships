@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,306 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 3, 2026, 4:06 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,305 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 3, 2026, 4:06 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (302) · [AI and ML](#ai-and-ml-internships) (178) · [Data](#data-internships) (134) · [Security](#security-internships) (61) · [Product and design](#product-and-design-internships) (83) · [Hardware](#hardware-internships) (392) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (156) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (301) · [AI and ML](#ai-and-ml-internships) (178) · [Data](#data-internships) (134) · [Security](#security-internships) (61) · [Product and design](#product-and-design-internships) (83) · [Hardware](#hardware-internships) (392) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (156) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -314,7 +314,6 @@
 | **Skydio** | Mobile Software Engineer Intern - Summer 2027 | San Mateo, CA (hybrid) | \$47 to \$58/hr | Oct&nbsp;20 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/m8dnpx9gn/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/m8dnpx9gn/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **RTX** | Co-op: Systems Engineering Co-op (Summer-Fall 2027) - Onsite | Cedar Rapids, IA | \$37K to \$82K/yr | Oct&nbsp;19 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/m900pw619/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/m900pw619/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Greystone** | Salesforce Developer Intern - Summer 2027 | New York City, NY | \$29/hr | Oct&nbsp;19 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s4tetgk4i/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s4tetgk4i/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Palantir Technologies** | Software Engineer, Internship - Query Engines | New York City, NY | \$11K/mo | Oct&nbsp;19 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/lzo8g45gl/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/lzo8g45gl/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
