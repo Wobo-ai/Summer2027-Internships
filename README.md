@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,282 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 4, 2026, 6:08 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,281 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 4, 2026, 6:08 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (292) · [AI and ML](#ai-and-ml-internships) (170) · [Data](#data-internships) (132) · [Security](#security-internships) (60) · [Product and design](#product-and-design-internships) (83) · [Hardware](#hardware-internships) (393) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (152) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (292) · [AI and ML](#ai-and-ml-internships) (169) · [Data](#data-internships) (132) · [Security](#security-internships) (60) · [Product and design](#product-and-design-internships) (83) · [Hardware](#hardware-internships) (393) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (152) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -481,7 +481,6 @@
 | **Insperity** | Rotational AI Intern | Kingwood, TX |  | Oct&nbsp;21 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s48jo6p92/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s48jo6p92/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **NVIDIA** | Product Management MBA Intern, Gaming, Content Creation, and PC AI - Summer 2027 🎓 | Santa Clara, CA | \$38 to \$94/hr | Oct&nbsp;20 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/mgytmhwun/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/mgytmhwun/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **GlobalFoundries** | AI Software Intern (Summer 2027) | Santa Clara, CA | \$20 to \$40/hr | Oct&nbsp;20 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/mgyzpilt4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/mgyzpilt4/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **ISO New England** | Student Internship - AI Assisted Modeling of Energy Storage 🎓 | Holyoke, MA | \$19 to \$36/hr | Oct&nbsp;20 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/n6vx357c3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/n6vx357c3/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
