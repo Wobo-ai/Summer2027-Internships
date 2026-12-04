@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,281 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 4, 2026, 6:08 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,279 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 4, 2026, 6:08 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (292) · [AI and ML](#ai-and-ml-internships) (169) · [Data](#data-internships) (132) · [Security](#security-internships) (60) · [Product and design](#product-and-design-internships) (83) · [Hardware](#hardware-internships) (393) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (152) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (292) · [AI and ML](#ai-and-ml-internships) (169) · [Data](#data-internships) (131) · [Security](#security-internships) (59) · [Product and design](#product-and-design-internships) (83) · [Hardware](#hardware-internships) (393) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (152) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -619,7 +619,6 @@
 | **Insperity** | Rotational Data Analytics Intern | Kingwood, TX |  | Oct&nbsp;21 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s48jpa1mk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s48jpa1mk/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **KeyCorp** | 2027 Summer Marketing Analytics Internship - Cleveland | Brooklyn, OH (hybrid) | \$25/hr | Oct&nbsp;20 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/mfd2numec/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/mfd2numec/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Anduril Industries** | 2027 Finance Data Analyst Intern | Costa Mesa, CA |  | Oct&nbsp;20 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/m5fjxwun6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/m5fjxwun6/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **ISO New England** | Student Internship - Market Data Analyst | Holyoke, MA | \$19 to \$36/hr | Oct&nbsp;20 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/n6vxevsei/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/n6vxevsei/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
@@ -686,7 +685,6 @@
 | **Highmark Health** | Summer 2027 Cyber Risk Management Analyst Undergraduate Intern | Camp Hill, PA |  | Oct&nbsp;25 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/nn8887sk1/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/nn8887sk1/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Booz Allen** | University - 2027 Summer Games Cyber Security Intern - Lexington, MA <kbd>clearance</kbd> | Lexington, MA | \$53K to \$108K/yr | Oct&nbsp;25 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/net8rdjp5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/net8rdjp5/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Langan Engineering & Environmental Services** | Intern/Co-op - Cyber Security (Spring & Summer 2027) | Parsippany, NJ | \$25 to \$32/hr | Oct&nbsp;22 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s2of0w9w3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s2of0w9w3/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **ISO New England** | Student Internship - Cyber Adversary Defense Optimization | Holyoke, MA | \$19 to \$36/hr | Oct&nbsp;20 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/n6vx6k4ja/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/n6vx6k4ja/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
