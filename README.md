@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,281 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 4, 2026, 4:39 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,282 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 4, 2026, 4:39 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (292) · [AI and ML](#ai-and-ml-internships) (170) · [Data](#data-internships) (132) · [Security](#security-internships) (60) · [Product and design](#product-and-design-internships) (83) · [Hardware](#hardware-internships) (393) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (151) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (292) · [AI and ML](#ai-and-ml-internships) (170) · [Data](#data-internships) (132) · [Security](#security-internships) (60) · [Product and design](#product-and-design-internships) (83) · [Hardware](#hardware-internships) (393) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (152) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -1185,6 +1185,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Complex NTWRK** | Social Media Analytics Intern (College Credit: Spring 2027) | New York City, NY |  | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/tzg278kxl/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tzg278kxl/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Northrop Grumman** | 2027 Spring Mechanical Design Engineer Co-op - Sunnyvale CA <kbd>clearance</kbd> | Sunnyvale, CA | \$22 to \$39/hr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/ty4htl0pc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ty4htl0pc/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Boston Dynamics** | Actuation Mechanical Engineer Co-Op | Waltham, MA | \$32 to \$37/hr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/txvz1ie7p/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/txvz1ie7p/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Shield** | 2027 June Co-op - Electrical Engineering, Hardware Test - 6382 | Seattle, WA |  | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/tsr7pkm08/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tsr7pkm08/?utm_source=github&utm_medium=list&utm_campaign=internships) |
