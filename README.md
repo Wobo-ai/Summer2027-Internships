@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,285 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 5, 2026, 2:47 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,284 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 5, 2026, 2:47 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (285) · [AI and ML](#ai-and-ml-internships) (169) · [Data](#data-internships) (131) · [Security](#security-internships) (57) · [Product and design](#product-and-design-internships) (81) · [Hardware](#hardware-internships) (402) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (160) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (285) · [AI and ML](#ai-and-ml-internships) (169) · [Data](#data-internships) (131) · [Security](#security-internships) (57) · [Product and design](#product-and-design-internships) (81) · [Hardware](#hardware-internships) (402) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (159) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -1339,7 +1339,6 @@
 | **Dematic** | Software Analytics Co-op | Grand Rapids, MI (hybrid) | \$19 to \$23/hr | Oct&nbsp;21 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/monu2s26v/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/monu2s26v/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Industrial Electric Manufacturing** | Manufacturing Engineer Co-Op (Spring 2027) | Jacksonville, FL |  | Oct&nbsp;21 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/mebv031ic/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/mebv031ic/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **QuEra Computing, Inc.** | Optical Engineer Co-Op 🎓 | Boston, MA | \$50 to \$60/hr | Oct&nbsp;21 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/me4067c9v/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/me4067c9v/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Analytic Partners** | Data Science Co-Op \| January 2027 | Miami, FL (hybrid) |  | Oct&nbsp;21 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/ma46nql1a/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ma46nql1a/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
