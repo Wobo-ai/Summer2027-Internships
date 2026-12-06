@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,246 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 6, 2026, 2:54 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,246 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 6, 2026, 3:38 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (278) · [AI and ML](#ai-and-ml-internships) (167) · [Data](#data-internships) (128) · [Security](#security-internships) (56) · [Product and design](#product-and-design-internships) (77) · [Hardware](#hardware-internships) (392) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (148) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (278) · [AI and ML](#ai-and-ml-internships) (166) · [Data](#data-internships) (128) · [Security](#security-internships) (56) · [Product and design](#product-and-design-internships) (77) · [Hardware](#hardware-internships) (392) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (149) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -464,7 +464,6 @@
 | **Bosch** | Agentic AI R&D Intern 🎓 | Sunnyvale, CA | \$53 to \$70/hr | Oct&nbsp;23 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/mvy5sn4qg/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/mvy5sn4qg/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **KLA** | Software Engineering Intern – AI/ML for Diagnostics & Calibration | Milpitas, CA | \$37 to \$58/hr | Oct&nbsp;22 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/mpfx8jvtg/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/mpfx8jvtg/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Rivian and Volkswagen Group Technologies** | Data Engineering Intern - AI & Analytics (Summer 2027) | Palo Alto, CA (hybrid) |  | Oct&nbsp;22 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s3g58jczb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s3g58jczb/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Waymo** | 2027 Summer Intern, PhD, AI Foundations - Recipes 🎓 | Mountain View, CA (hybrid) | \$85/hr | Oct&nbsp;22 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/mn3ksw9oy/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/mn3ksw9oy/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
@@ -1153,6 +1152,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Genesis Global Group** | For-Credit Product Management & Merchandising Intern (Spring 2027) | Princeton, NJ |  | Dec&nbsp;6 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/uaasx9kdw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uaasx9kdw/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Acorn Product Development** | Mechanical Engineer Co-Op - Waltham, MA | Waltham, MA |  | Dec&nbsp;5 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/u3pxtx1mi/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u3pxtx1mi/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Bosch** | Manufacturing Engineering / Operations Co-op - Spring 2027 | Pineville, NC |  | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/u23b6ezgq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u23b6ezgq/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Honeywell** | Data Science Engineer (PhD Coop) | Atlanta, GA |  | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/u1iow4tyt/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u1iow4tyt/?utm_source=github&utm_medium=list&utm_campaign=internships) |
