@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,260 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 6, 2026, 12:52 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,259 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 6, 2026, 1:53 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (280) · [AI and ML](#ai-and-ml-internships) (168) · [Data](#data-internships) (128) · [Security](#security-internships) (57) · [Product and design](#product-and-design-internships) (78) · [Hardware](#hardware-internships) (394) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (155) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (280) · [AI and ML](#ai-and-ml-internships) (168) · [Data](#data-internships) (128) · [Security](#security-internships) (57) · [Product and design](#product-and-design-internships) (78) · [Hardware](#hardware-internships) (393) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (155) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -1152,7 +1152,6 @@
 | **American Electric Power** | Electrical Engineering Intern – Columbus, OH and nearby areas- Summer 2027 | Columbus, OH |  | Oct&nbsp;22 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/n54i75ux5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/n54i75ux5/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Rivian and Volkswagen Group Technologies** | Electromechanical Design Engineering Intern (Summer 2027) | Palo Alto, CA (hybrid) |  | Oct&nbsp;22 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s3g5g88yp/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s3g5g88yp/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **DoorDash** | Mechanical Engineering, Intern - Labs (Summer 2027) | Oakland, CA | \$89K to \$131K/yr | Oct&nbsp;22 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/mn34x661l/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/mn34x661l/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Stantec** | Process Mechanical Engineering Intern - Water (Summer 2027) | Phoenix, AZ |  | Oct&nbsp;22 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/m9mkol0ks/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/m9mkol0ks/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
