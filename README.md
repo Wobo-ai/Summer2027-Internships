@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,250 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 6, 2026, 1:55 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,246 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 6, 2026, 2:54 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (279) · [AI and ML](#ai-and-ml-internships) (167) · [Data](#data-internships) (128) · [Security](#security-internships) (56) · [Product and design](#product-and-design-internships) (77) · [Hardware](#hardware-internships) (392) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (151) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (278) · [AI and ML](#ai-and-ml-internships) (167) · [Data](#data-internships) (128) · [Security](#security-internships) (56) · [Product and design](#product-and-design-internships) (77) · [Hardware](#hardware-internships) (392) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (148) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -291,7 +291,6 @@
 | ↳ | Software Engineering Intern - Connected Systems (Summer 2027) | Palo Alto, CA (hybrid) |  | Oct&nbsp;22 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s3g6zndy2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s3g6zndy2/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Software Engineering Intern - Applications (Summer 2027) | Palo Alto, CA (hybrid) |  | Oct&nbsp;22 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s3g6vp5gy/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s3g6vp5gy/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Palantir Technologies** | Forward Deployed Software Engineer, Internship - Warp Speed | New York City, NY | \$10K/mo | Oct&nbsp;22 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/mpxg5g072/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/mpxg5g072/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Skydio** | Frontend Software Engineer Intern - Summer 2027 | San Mateo, CA (hybrid) | \$47 to \$70/hr | Oct&nbsp;22 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/mh9vyfqbk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/mh9vyfqbk/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
@@ -1233,7 +1232,6 @@
 | **Ultragenyx Pharmaceutical** | Co-op, Process Engineer | Bedford, MA | \$23 to \$28/hr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rc21vhrzy/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rc21vhrzy/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Honeywell** | Spring 2027 Artificial Intelligence / Machine Learning Co-Op | United States | \$26 to \$45/hr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r8i8yvw08/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r8i8yvw08/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Spring 2027 Software Engineering Co-op | Remote (US) | \$26 to \$45/hr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r8i8x6brc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r8i8x6brc/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Genesis Global Group** | For-Credit Product Management & Merchandising Intern (Spring 2027) | Princeton, NJ |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r5g7xhita/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r5g7xhita/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Watlow** | Manufacturing Engineering Co-Op - WIN | Winona, MN |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r4kgvqh9c/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r4kgvqh9c/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Legence** | Mechanical Engineer Intern/Co-op Spring 2027 | Lexington, KY |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r42r4ry48/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r42r4ry48/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Electrical Engineer Intern/Co-op Spring 2027 (multiple locations) | Lexington, KY |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r42r3i43q/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r42r3i43q/?utm_source=github&utm_medium=list&utm_campaign=internships) |
@@ -1303,8 +1301,6 @@
 | **Figure** | Developer Productivity Intern \[Winter 2027\] | San Jose, CA | \$40 to \$45/hr | Oct&nbsp;23 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/mvw6vlmzk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/mvw6vlmzk/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Skydio** | Embedded Software Engineer Intern - Winter 2027 | San Mateo, CA (hybrid) | \$47 to \$58/hr | Oct&nbsp;23 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/mycjqws1z/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/mycjqws1z/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **DuBois Chemicals** | Manufacturing Engineering Co-op (Spring 2027) | Sharonville, OH |  | Oct&nbsp;22 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/mpphaotlj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/mpphaotlj/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Twitch** | Undergrad Software Engineering Intern (Grad Year: Winter 2027) | San Francisco, CA | \$43 to \$89/hr | Oct&nbsp;22 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/mn2z8zvdz/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/mn2z8zvdz/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| ↳ | Undergrad Software Engineering Intern (Grad Year: Spring 2028) | San Francisco, CA | \$43 to \$89/hr | Oct&nbsp;22 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/mn2z79wrc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/mn2z79wrc/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
