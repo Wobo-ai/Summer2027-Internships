@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,254 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 6, 2026, 12:54 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,250 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 6, 2026, 1:55 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (279) · [AI and ML](#ai-and-ml-internships) (167) · [Data](#data-internships) (128) · [Security](#security-internships) (57) · [Product and design](#product-and-design-internships) (78) · [Hardware](#hardware-internships) (392) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (153) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (279) · [AI and ML](#ai-and-ml-internships) (167) · [Data](#data-internships) (128) · [Security](#security-internships) (56) · [Product and design](#product-and-design-internships) (77) · [Hardware](#hardware-internships) (392) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (151) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -664,7 +664,6 @@
 | **Figma** | PhD Intern, Security Engineer (2027) 🎓 | San Francisco, CA (hybrid) | \$74/hr | Oct&nbsp;28 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s3pf8qn9a/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s3pf8qn9a/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **HCSC** | Early Careers - Cybersecurity Operations Intern | Chicago, IL (hybrid) | \$19 to \$34/hr | Oct&nbsp;28 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s39flo26x/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s39flo26x/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Highmark Health** | Summer 2027 Cyber Risk Management Analyst Undergraduate Intern | Camp Hill, PA |  | Oct&nbsp;25 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/nn8887sk1/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/nn8887sk1/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Langan Engineering & Environmental Services** | Intern/Co-op - Cyber Security (Spring & Summer 2027) | Parsippany, NJ | \$25 to \$32/hr | Oct&nbsp;22 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s2of0w9w3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s2of0w9w3/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
@@ -749,7 +748,6 @@
 | **SEL** | UI/UX Designer Intern | Pullman, WA | \$23 to \$29/hr | Oct&nbsp;25 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/nmsh1a9ro/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/nmsh1a9ro/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **ABB** | Product Management Intern Drive Products - Summer 2027 | New Berlin, WI | \$20 to \$34/hr | Oct&nbsp;25 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/sclkud9g4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sclkud9g4/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Stanley Black & Decker** | UX/UI Design Intern - Summer 2027 | Valley City, OH | \$39K to \$62K/yr | Oct&nbsp;23 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/n54paj4s3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/n54paj4s3/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Nex** | Summer 2027 \| UI Motion Artist Intern | San Jose, CA (remote) |  | Oct&nbsp;22 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/mm7i49wuk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/mm7i49wuk/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
@@ -1164,7 +1162,6 @@
 | ↳ | Electrical Engineering Co-op | Vineland, NJ |  | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/tzqqnt85b/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tzqqnt85b/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Sunday Robotics** | Robotics Systems Engineering Intern - Spring 2027 | Redwood City, CA |  | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/u1pthmbv1/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u1pthmbv1/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **ZOLL** | Electrical Engineering CO-OP | Pittsburgh, PA | \$20 to \$24/hr | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/u3cvoutgg/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u3cvoutgg/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Parsons** | Computer Engineering - Intern (Spring 2027) | Remote (US) | \$23 to \$40/hr | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/u4oma351y/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u4oma351y/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Merck & Co., Inc.** | 2027 Future Talent Program - Data, AI, and Genome Sciences, Cellular model systems, Wet lab-based - Co-op | Cambridge, MA | \$40K to \$111K/yr | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/u3a72zyl3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u3a72zyl3/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | 2027 Future Talent Program - Data, AI, and Genome Sciences Single cell sequencing, Wet lab-based - Co-op | Cambridge, MA | \$40K to \$111K/yr | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/u3a6xaegr/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u3a6xaegr/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **IMEG** | Electrical Engineering Co-Op \| Atlanta, GA | Atlanta, GA |  | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/u187s7og3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u187s7og3/?utm_source=github&utm_medium=list&utm_campaign=internships) |
@@ -1308,7 +1305,6 @@
 | **DuBois Chemicals** | Manufacturing Engineering Co-op (Spring 2027) | Sharonville, OH |  | Oct&nbsp;22 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/mpphaotlj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/mpphaotlj/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Twitch** | Undergrad Software Engineering Intern (Grad Year: Winter 2027) | San Francisco, CA | \$43 to \$89/hr | Oct&nbsp;22 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/mn2z8zvdz/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/mn2z8zvdz/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Undergrad Software Engineering Intern (Grad Year: Spring 2028) | San Francisco, CA | \$43 to \$89/hr | Oct&nbsp;22 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/mn2z79wrc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/mn2z79wrc/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Multiply Labs** | Mechanical Engineering Co-op/Intern (Spring 2027) | San Francisco, CA | \$5K/mo | Oct&nbsp;22 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/mjokvvigv/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/mjokvvigv/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
