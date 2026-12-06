@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,259 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 6, 2026, 1:53 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,258 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 6, 2026, 2:52 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (280) · [AI and ML](#ai-and-ml-internships) (168) · [Data](#data-internships) (128) · [Security](#security-internships) (57) · [Product and design](#product-and-design-internships) (78) · [Hardware](#hardware-internships) (393) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (155) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (279) · [AI and ML](#ai-and-ml-internships) (168) · [Data](#data-internships) (128) · [Security](#security-internships) (57) · [Product and design](#product-and-design-internships) (78) · [Hardware](#hardware-internships) (393) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (155) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -54,7 +54,6 @@
 | **T-Mobile** | Summer 2027 Software Engineering Internship | Overland Park, KS +1 | \$27 to \$50/hr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/twaoyah2o/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/twaoyah2o/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Simons Foundation** | Software Engineer Intern 🎓 | New York City, NY | \$20 to \$28/hr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/tscceb0ye/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tscceb0ye/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **RTX** | Engineering Intern Summer 2027 – Agile Software Development - Onsite | East Hartford, CT | \$37K to \$82K/yr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/ttnm4zg1c/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ttnm4zg1c/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Northrop Grumman** | 2027 Software Engineering Intern - Chandler AZ | Chandler, AZ | \$19 to \$34/hr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/tsn5t8w4q/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tsn5t8w4q/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Arkansas Blue Cross and Blue Shield** | Data Integration Developer Intern | Little Rock, AR | \$16 to \$18/hr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/ttjs43n4s/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ttjs43n4s/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Enterprise System Team Developer Intern | Little Rock, AR | \$16 to \$18/hr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/ttjs3zs22/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ttjs3zs22/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **IMC** | 2027 Launchpad Software Engineer Program | Chicago, IL |  | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/tqjk6sd37/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tqjk6sd37/?utm_source=github&utm_medium=list&utm_campaign=internships) |
