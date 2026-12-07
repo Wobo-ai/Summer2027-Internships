@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,223 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 7, 2026, 5:10 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,222 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 7, 2026, 12:50 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (273) · [AI and ML](#ai-and-ml-internships) (163) · [Data](#data-internships) (124) · [Security](#security-internships) (56) · [Product and design](#product-and-design-internships) (77) · [Hardware](#hardware-internships) (383) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (147) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (273) · [AI and ML](#ai-and-ml-internships) (162) · [Data](#data-internships) (124) · [Security](#security-internships) (56) · [Product and design](#product-and-design-internships) (77) · [Hardware](#hardware-internships) (383) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (147) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -436,7 +436,6 @@
 | **Wellmark, Inc** | Software Engineer Internship – AI Platform Team | Des Moines, IA (hybrid) |  | Nov&nbsp;2 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/p84g6suml/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/p84g6suml/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Samsung Semiconductor** | Intern, AI Application Engineer | Folsom, CA | \$28 to \$68/hr | Nov&nbsp;2 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/p8ulbxbhe/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/p8ulbxbhe/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Trace3** | Workplace AI Intern | Detroit, MI | \$18 to \$26/hr | Nov&nbsp;2 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/p962niysa/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/p962niysa/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **NVIDIA** | AI Compiler and Kernel Intern – Summer 2027 | Austin, TX | \$20 to \$94/hr | Nov&nbsp;1 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/pc1my5kfb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/pc1my5kfb/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **KLA** | Software Engineer (AI/ML) Intern 🎓 | Austin, TX | \$22 to \$43/hr | Nov&nbsp;1 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/pbc95w8nc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/pbc95w8nc/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Entrust** | AI Developer Intern | Shakopee, MN (hybrid) | \$23 to \$26/hr | Nov&nbsp;1 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/p28fawibz/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/p28fawibz/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Toyota Research Institute** | Machine Learning/Agentic AI Intern 🎓 | Cambridge, MA (hybrid) | \$40 to \$58/hr | Oct&nbsp;30 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/ogcaejmb6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ogcaejmb6/?utm_source=github&utm_medium=list&utm_campaign=internships) |
