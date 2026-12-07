@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,225 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 7, 2026, 2:52 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,225 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 7, 2026, 3:47 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (273) · [AI and ML](#ai-and-ml-internships) (164) · [Data](#data-internships) (125) · [Security](#security-internships) (56) · [Product and design](#product-and-design-internships) (77) · [Hardware](#hardware-internships) (383) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (147) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (274) · [AI and ML](#ai-and-ml-internships) (164) · [Data](#data-internships) (124) · [Security](#security-internships) (56) · [Product and design](#product-and-design-internships) (77) · [Hardware](#hardware-internships) (383) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (147) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -13,6 +13,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **U.S. Bank** | Mainframe Software Engineer Apprentice | Hopkins, MN |  | Dec&nbsp;6 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/ubo2tss71/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ubo2tss71/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Nabors** | Intern - Forward Deployed Engineering | Houston, TX |  | Dec&nbsp;5 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/u5mv6wczl/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u5mv6wczl/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Texas Instruments** | Magnetics Systems Engineering Intern 🎓 | Santa Clara, CA |  | Dec&nbsp;5 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/u5mv2z9g0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u5mv2z9g0/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Starfish Space Inc.** | Software Engineering Intern | Tukwila, WA (hybrid) |  | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/u6laqghhr/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u6laqghhr/?utm_source=github&utm_medium=list&utm_campaign=internships) |
@@ -588,7 +589,6 @@
 | **Valmont** | Operations Data Analyst Intern | Valley, NE |  | Oct&nbsp;25 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/neywflh45/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/neywflh45/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Federal Home Loan Bank of Indianapolis** | Business Intelligence Intern | Indianapolis, IN (hybrid) |  | Oct&nbsp;25 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/nek3al3ws/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/nek3al3ws/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Bertelsmann** | Data Science Intern 🎓 | New York | \$19/hr | Oct&nbsp;23 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/mvfi5uzyq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/mvfi5uzyq/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **WSP** | Transportation Data Analyst Intern - Summer 2027 | Seattle, WA | \$25 to \$32/hr | Oct&nbsp;23 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/mneu1n0cu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/mneu1n0cu/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
