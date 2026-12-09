@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,252 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 9, 2026, 5:48 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,254 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 9, 2026, 6:42 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (281) · [AI and ML](#ai-and-ml-internships) (178) · [Data](#data-internships) (126) · [Security](#security-internships) (55) · [Product and design](#product-and-design-internships) (79) · [Hardware](#hardware-internships) (387) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (146) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (281) · [AI and ML](#ai-and-ml-internships) (178) · [Data](#data-internships) (126) · [Security](#security-internships) (55) · [Product and design](#product-and-design-internships) (79) · [Hardware](#hardware-internships) (389) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (146) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -775,6 +775,8 @@
 | **Renesas Electronics** | Intern, Process Engineer | Palm Bay, FL |  | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/uk91jjqle/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uk91jjqle/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **WSP** | Mechanical Engineering Intern- Summer 2027 | Washington, DC +1 | \$19 to \$32/hr | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/ugvlmy94u/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ugvlmy94u/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Oshkosh AeroTech** | Engineer Intern - Mechanical (Year Round) | Clearwater, FL | \$18 to \$37/hr | Dec&nbsp;7 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/umh3jd84a/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/umh3jd84a/?utm_source=github&utm_medium=list&utm_campaign=internships) |
+| **Northrop Grumman** | (Skillbridge) – Electrical Engineer 1 <kbd>clearance</kbd> | Chandler, AZ | \$64K to \$96K/yr | Dec&nbsp;7 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/unauajoyu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/unauajoyu/?utm_source=github&utm_medium=list&utm_campaign=internships) |
+| ↳ | 2027 Material Process Engineer Intern- Redondo Beach CA | Redondo Beach, CA | \$22 to \$39/hr | Dec&nbsp;7 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/unasuq7oo/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/unasuq7oo/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Hitachi Digital Services** | Intern - Manufacturing Engineer | Hagerstown, MD | \$25/hr | Dec&nbsp;7 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/umfhzby53/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/umfhzby53/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Bloom Energy** | Mechanical Engineering Intern | San Jose, CA | \$36 to \$39/hr | Dec&nbsp;7 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/umnzn424r/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/umnzn424r/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Manufacturing Engineer Intern | San Jose, CA | \$36 to \$39/hr | Dec&nbsp;7 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/umnzmk4dc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/umnzmk4dc/?utm_source=github&utm_medium=list&utm_campaign=internships) |
