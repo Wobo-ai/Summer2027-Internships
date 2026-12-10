@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,250 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 10, 2026, 4:25 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,251 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 10, 2026, 4:25 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (282) · [AI and ML](#ai-and-ml-internships) (184) · [Data](#data-internships) (123) · [Security](#security-internships) (54) · [Product and design](#product-and-design-internships) (78) · [Hardware](#hardware-internships) (387) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (142) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (283) · [AI and ML](#ai-and-ml-internships) (184) · [Data](#data-internships) (123) · [Security](#security-internships) (54) · [Product and design](#product-and-design-internships) (78) · [Hardware](#hardware-internships) (387) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (142) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -19,6 +19,7 @@
 | **Imgacademy** | Network/Systems Engineer Intern, Summer 2027 | Bradenton, FL |  | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/uonwqbgyc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uonwqbgyc/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Geoprobe** | Software Development Intern | Salina, KS |  | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/uoi2ty112/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uoi2ty112/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Waymo** | 2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation | Mountain View, CA (hybrid) | \$60/hr | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/uqfo5hzbc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uqfo5hzbc/?utm_source=github&utm_medium=list&utm_campaign=internships) |
+| **Hypercubic** | Founding Software Engineer (Backend) - Intern | San Francisco, CA |  | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/uqf0nu2fd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uqf0nu2fd/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Innovative Defense Technologies** | Tactical Software Engineer Intern - JobID-0363 <kbd>clearance</kbd> | Mount Laurel, NJ | \$28 to \$34/hr | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/unuow3nx8/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/unuow3nx8/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Search Jobs - INL Professional** | Systems Engineering Intern - Summer 2027 | Idaho Falls, ID | \$27 to \$32/hr | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/ulachxfuv/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ulachxfuv/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Zebra Technologies** | 2027 Summer Internship (US) - Software Engineer | Holtsville, NY (hybrid) | \$30 to \$41/hr | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/uq4re87em/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uq4re87em/?utm_source=github&utm_medium=list&utm_campaign=internships) |
