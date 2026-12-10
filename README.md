@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,251 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 10, 2026, 4:25 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,250 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 10, 2026, 4:25 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (283) · [AI and ML](#ai-and-ml-internships) (184) · [Data](#data-internships) (123) · [Security](#security-internships) (54) · [Product and design](#product-and-design-internships) (78) · [Hardware](#hardware-internships) (387) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (142) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (283) · [AI and ML](#ai-and-ml-internships) (184) · [Data](#data-internships) (123) · [Security](#security-internships) (54) · [Product and design](#product-and-design-internships) (78) · [Hardware](#hardware-internships) (386) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (142) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -1156,7 +1156,6 @@
 | ↳ | Test Engineering Intern - Space Technologies | Albuquerque, NM |  | Oct&nbsp;26 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/nwr55hjwn/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/nwr55hjwn/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Electrical Engineering Intern - Space Technologies | Albuquerque, NM |  | Oct&nbsp;26 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/nwr54pkxy/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/nwr54pkxy/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Manufacturing Engineering Intern | Petaluma, CA |  | Oct&nbsp;26 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/nnpt5hygy/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/nnpt5hygy/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Skydio** | Autonomy Engineer Intern, Autonomy Infrastructure, Systems and Tools, 2027 (HQ) | San Mateo, CA | \$47 to \$70/hr | Oct&nbsp;26 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/neto2mkbc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/neto2mkbc/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
