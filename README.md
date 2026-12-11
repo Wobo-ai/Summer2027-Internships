@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,244 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 10, 2026, 4:15 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,243 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 11, 2026, 12:52 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (281) · [AI and ML](#ai-and-ml-internships) (186) · [Data](#data-internships) (126) · [Security](#security-internships) (54) · [Product and design](#product-and-design-internships) (79) · [Hardware](#hardware-internships) (384) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (134) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (281) · [AI and ML](#ai-and-ml-internships) (186) · [Data](#data-internships) (126) · [Security](#security-internships) (54) · [Product and design](#product-and-design-internships) (79) · [Hardware](#hardware-internships) (383) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (134) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -1140,7 +1140,6 @@
 | **The Toro Company** | Manufacturing Engineer Intern - Exmark | Beatrice, NE | \$22 to \$28/hr | Oct&nbsp;29 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/od8zn84y7/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/od8zn84y7/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **PCI Pharma** | Process Engineer Intern | Rockford, IL | \$20/hr | Oct&nbsp;29 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/oefjft4h8/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/oefjft4h8/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Kimball Electronics** | Manufacturing Engineer Intern | Indianapolis, IN |  | Oct&nbsp;29 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s4joq6843/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s4joq6843/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **CarMax** | Process Engineer Intern | Richmond, VA | \$23 to \$35/hr | Oct&nbsp;29 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/oe6e4uyqd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/oe6e4uyqd/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Applied Materials** | Summer 2027 Mechanical Engineer Intern- Bachelor's / Master's (Santa Clara, CA) | Santa Clara, CA |  | Oct&nbsp;29 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/ormeek3bo/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ormeek3bo/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Summer 2027 Electrical Radio Frequency Engineer Intern- Master's/PhD (Santa Clara, CA) 🎓 | Santa Clara, CA |  | Oct&nbsp;29 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/orme9j42m/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/orme9j42m/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Arc Boat Company** | Manufacturing Engineering Intern | Torrance, CA | \$36/hr | Oct&nbsp;28 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/o1wqp8nk0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/o1wqp8nk0/?utm_source=github&utm_medium=list&utm_campaign=internships) |
