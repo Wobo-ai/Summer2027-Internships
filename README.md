@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,248 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 11, 2026, 4:57 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,246 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 11, 2026, 4:57 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (279) · [AI and ML](#ai-and-ml-internships) (189) · [Data](#data-internships) (126) · [Security](#security-internships) (51) · [Product and design](#product-and-design-internships) (81) · [Hardware](#hardware-internships) (381) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (141) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (279) · [AI and ML](#ai-and-ml-internships) (189) · [Data](#data-internships) (125) · [Security](#security-internships) (51) · [Product and design](#product-and-design-internships) (81) · [Hardware](#hardware-internships) (380) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (141) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -620,7 +620,6 @@
 | **IAT Insurance Group** | Data Engineering & Visualization Internship | Raleigh, NC (hybrid) |  | Oct&nbsp;28 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s48smqdku/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s48smqdku/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Federal Home Loan Bank of Indianapolis** | MPP Data Analytics Intern | Indianapolis, IN (hybrid) |  | Oct&nbsp;27 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/nw91vwcu2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/nw91vwcu2/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **SageSure** | Data Science Product Analyst Intern | Fairfield, CA |  | Oct&nbsp;27 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s4jix9br9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s4jix9br9/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Strada Education Foundation** | Strada Education Foundation Internship: Clear Outcomes and Data Science Intern | Washington, DC (hybrid) | \$23/hr | Oct&nbsp;27 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/ok0d85e2m/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ok0d85e2m/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
@@ -1154,7 +1153,6 @@
 | **Apogee Architectural Metals** | Summer Intern - Process Engineer | Faribault, MN +1 | \$23 to \$25/hr | Oct&nbsp;27 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/o5a95xhw7/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/o5a95xhw7/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Summer Intern - Controls Engineer | Faribault, MN | \$23 to \$25/hr | Oct&nbsp;27 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/o5a94dw7w/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/o5a94dw7w/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Castelion Corporation** | Mechanical Engineering Intern (Summer 2027) | Allen, TX |  | Oct&nbsp;27 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s335hnf8d/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s335hnf8d/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Resurgent Industries** | Embedded Firmware and Controls Engineer (Entry-Level / Intern) | Austin, TX |  | Oct&nbsp;27 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s4pixblk4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s4pixblk4/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
