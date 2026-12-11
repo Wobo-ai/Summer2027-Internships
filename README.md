@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,251 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 11, 2026, 4:57 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,248 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 11, 2026, 4:57 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (279) · [AI and ML](#ai-and-ml-internships) (189) · [Data](#data-internships) (126) · [Security](#security-internships) (51) · [Product and design](#product-and-design-internships) (81) · [Hardware](#hardware-internships) (383) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (142) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (279) · [AI and ML](#ai-and-ml-internships) (189) · [Data](#data-internships) (126) · [Security](#security-internships) (51) · [Product and design](#product-and-design-internships) (81) · [Hardware](#hardware-internships) (381) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (141) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -1155,8 +1155,6 @@
 | ↳ | Summer Intern - Controls Engineer | Faribault, MN | \$23 to \$25/hr | Oct&nbsp;27 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/o5a94dw7w/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/o5a94dw7w/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Castelion Corporation** | Mechanical Engineering Intern (Summer 2027) | Allen, TX |  | Oct&nbsp;27 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s335hnf8d/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s335hnf8d/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Resurgent Industries** | Embedded Firmware and Controls Engineer (Entry-Level / Intern) | Austin, TX |  | Oct&nbsp;27 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s4pixblk4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s4pixblk4/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| ↳ | Mechanical Engineer (Entry-Level / Intern) | Austin, TX |  | Oct&nbsp;27 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s4pj2zz0s/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s4pj2zz0s/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| ↳ | Electrical Engineer (Entry-Level / Intern) | Austin, TX |  | Oct&nbsp;27 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s4piu4l75/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s4piu4l75/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
@@ -1305,7 +1303,6 @@
 | **Wabtec** | Wabtec Spring 2027 Software Engineering Co-Op (10-Week) | Schenectady, NY | \$19 to \$33/hr | Oct&nbsp;27 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/nt7cs4q8h/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/nt7cs4q8h/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Nidec** | Application Engineering Co-Op | St. Louis, MO |  | Oct&nbsp;27 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/nvti9prl6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/nvti9prl6/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Peak Energy** | Electrical Design Engineer Intern (Spring 2027) | Burlingame, CA | \$30 to \$35/hr | Oct&nbsp;27 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s637dzybh/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s637dzybh/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Lila Sciences** | Co-Op, AI Nucleic Acid Design 🎓 | San Francisco, CA |  | Oct&nbsp;27 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/nu584vfp8/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/nu584vfp8/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
