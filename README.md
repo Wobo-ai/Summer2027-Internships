@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,244 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 11, 2026, 4:57 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,243 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 11, 2026, 12:51 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (279) · [AI and ML](#ai-and-ml-internships) (187) · [Data](#data-internships) (125) · [Security](#security-internships) (51) · [Product and design](#product-and-design-internships) (81) · [Hardware](#hardware-internships) (380) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (141) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (278) · [AI and ML](#ai-and-ml-internships) (187) · [Data](#data-internships) (125) · [Security](#security-internships) (51) · [Product and design](#product-and-design-internships) (81) · [Hardware](#hardware-internships) (380) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (141) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -291,7 +291,6 @@
 | ↳ | Software Engineering Intern, Connectivity - HP IQ | San Francisco, CA | \$40 to \$50/hr | Oct&nbsp;27 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/o5lf7blcg/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/o5lf7blcg/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Allegion** | Summer Intern – Software Engineering – Quality Assurance | Golden, CO | \$25 to \$26/hr | Oct&nbsp;27 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/o3xhmko2f/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/o3xhmko2f/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Summer Intern - Software Systems Engineering | Golden, CO | \$25 to \$26/hr | Oct&nbsp;27 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/o3xhldu7y/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/o3xhldu7y/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Commonwealth Fusion Systems** | Intern - Systems Engineer - Summer 2027 | Devens, MA |  | Oct&nbsp;27 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/nu6lt84i2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/nu6lt84i2/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
