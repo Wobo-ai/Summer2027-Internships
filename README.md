@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,246 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 10, 2026, 4:15 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,244 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 10, 2026, 4:15 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (281) · [AI and ML](#ai-and-ml-internships) (186) · [Data](#data-internships) (126) · [Security](#security-internships) (54) · [Product and design](#product-and-design-internships) (79) · [Hardware](#hardware-internships) (385) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (135) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (281) · [AI and ML](#ai-and-ml-internships) (186) · [Data](#data-internships) (126) · [Security](#security-internships) (54) · [Product and design](#product-and-design-internships) (79) · [Hardware](#hardware-internships) (384) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (134) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -1158,7 +1158,6 @@
 | **Resurgent Industries** | Embedded Firmware and Controls Engineer (Entry-Level / Intern) | Austin, TX |  | Oct&nbsp;27 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s4pixblk4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s4pixblk4/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Mechanical Engineer (Entry-Level / Intern) | Austin, TX |  | Oct&nbsp;27 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s4pj2zz0s/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s4pj2zz0s/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Electrical Engineer (Entry-Level / Intern) | Austin, TX |  | Oct&nbsp;27 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s4piu4l75/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s4piu4l75/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **HP IQ** | Electrical Engineering Intern, Hardware (Summer 2027) | San Francisco, CA |  | Oct&nbsp;26 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/nl57u5mpl/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/nl57u5mpl/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
@@ -1300,7 +1299,6 @@
 | **Nidec** | Application Engineering Co-Op | St. Louis, MO |  | Oct&nbsp;27 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/nvti9prl6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/nvti9prl6/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Peak Energy** | Electrical Design Engineer Intern (Spring 2027) | Burlingame, CA | \$30 to \$35/hr | Oct&nbsp;27 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s637dzybh/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s637dzybh/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Lila Sciences** | Co-Op, AI Nucleic Acid Design 🎓 | San Francisco, CA |  | Oct&nbsp;27 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/nu584vfp8/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/nu584vfp8/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Fourth Power** | Spring 2027 Mechanical Engineering & Materials Science Co-Op | Bedford, MA |  | Oct&nbsp;26 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s5y15ghs8/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s5y15ghs8/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
