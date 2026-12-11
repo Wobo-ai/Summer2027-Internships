@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,243 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 11, 2026, 12:51 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,243 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 11, 2026, 1:54 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (278) · [AI and ML](#ai-and-ml-internships) (187) · [Data](#data-internships) (125) · [Security](#security-internships) (51) · [Product and design](#product-and-design-internships) (81) · [Hardware](#hardware-internships) (380) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (141) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (278) · [AI and ML](#ai-and-ml-internships) (187) · [Data](#data-internships) (125) · [Security](#security-internships) (52) · [Product and design](#product-and-design-internships) (81) · [Hardware](#hardware-internships) (379) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (141) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -624,6 +624,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Genuine Parts Company** | Technology Intern – Cybersecurity - Summer 2027 | GA |  | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/uxo6dm3xp/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uxo6dm3xp/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Legend Biotech US** | Security Operations Center (SOC) Intern | Somerset, NJ |  | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/uuzff3ajj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uuzff3ajj/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Search Jobs - INL Professional** | Cybersecurity Awareness Program Intern - Summer 2027 | Idaho Falls, ID | \$27 to \$41/hr | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/uqosbjv35/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uqosbjv35/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Colonial Pipeline Company** | Cyber Intern | Alpharetta, GA |  | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/utcu29qlh/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/utcu29qlh/?utm_source=github&utm_medium=list&utm_campaign=internships) |
@@ -995,7 +996,6 @@
 | **The Toro Company** | Mechanical Engineering Intern - HammerHead | Lake Mills, WI | \$22 to \$28/hr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rgqc70b03/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rgqc70b03/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **SEL** | Electrical Engineering Intern - Automation | Boise, ID | \$24 to \$33/hr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rgvk622nv/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rgvk622nv/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Jabil** | Manufacturing Engineering Intern - Medical Device Manufacturing | Monument, CO | \$16 to \$32/hr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rgos49leb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rgos49leb/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Intel** | SLT Mechanical Design Intern 🎓 | Hillsboro, OR | \$89K/yr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rcysss8se/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rcysss8se/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Entegris** | Mechanical Engineering Intern - Summer 2027 | San Luis Obispo, CA | \$20 to \$30/hr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rh5kziq0o/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rh5kziq0o/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Manufacturing Engineering Intern - Summer 2027 | Aurora, IL | \$20 to \$30/hr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rdeyo6exl/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rdeyo6exl/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Manufacturing Engineer Intern | Colorado Springs, CO +1 | \$20 to \$30/hr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rdeyhsihq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rdeyhsihq/?utm_source=github&utm_medium=list&utm_campaign=internships) |
