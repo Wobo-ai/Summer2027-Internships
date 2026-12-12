@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,253 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 11, 2026, 6:15 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,242 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 11, 2026, 6:15 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (280) · [AI and ML](#ai-and-ml-internships) (190) · [Data](#data-internships) (123) · [Security](#security-internships) (54) · [Product and design](#product-and-design-internships) (81) · [Hardware](#hardware-internships) (384) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (141) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (277) · [AI and ML](#ai-and-ml-internships) (188) · [Data](#data-internships) (124) · [Security](#security-internships) (54) · [Product and design](#product-and-design-internships) (80) · [Hardware](#hardware-internships) (379) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (140) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -13,6 +13,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Mouser** | Software Engineer Intern | Mansfield, TX |  | Dec&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/uz8etnmjk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uz8etnmjk/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **apexanalytix** | Application Developer Internship | Greensboro, NC |  | Dec&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/uyn8krodv/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uyn8krodv/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Rescale** | Intern - Software Engineer, Agent Platform | Remote (US) |  | Dec&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/uyz0pwj7u/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uyz0pwj7u/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Rocket Lab Corporation** | Flight Software Intern Summer 2027 | Long Beach, CA | \$30/hr | Dec&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/v0i5ycguv/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v0i5ycguv/?utm_source=github&utm_medium=list&utm_campaign=internships) |
@@ -289,10 +290,6 @@
 | **Garda Capital Partners** | Software Engineer Intern (C#) | Wayzata, MN | \$45/hr | Oct&nbsp;28 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/obr0awea0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/obr0awea0/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Intuitive** | Manufacturing Software Engineering Intern | Sunnyvale, CA |  | Oct&nbsp;28 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/o2eyzinwd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/o2eyzinwd/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Mayo Clinic** | Graduate Engineering Intern - Software Development | Rochester, MN |  | Oct&nbsp;28 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/nqd3iqebs/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/nqd3iqebs/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **HP IQ** | Software Product Security Intern - HP IQ | San Francisco, CA | \$40 to \$50/hr | Oct&nbsp;27 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/o5lf885yj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/o5lf885yj/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| ↳ | Software Engineering Intern, Connectivity - HP IQ | San Francisco, CA | \$40 to \$50/hr | Oct&nbsp;27 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/o5lf7blcg/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/o5lf7blcg/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Allegion** | Summer Intern – Software Engineering – Quality Assurance | Golden, CO | \$25 to \$26/hr | Oct&nbsp;27 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/o3xhmko2f/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/o3xhmko2f/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| ↳ | Summer Intern - Software Systems Engineering | Golden, CO | \$25 to \$26/hr | Oct&nbsp;27 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/o3xhldu7y/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/o3xhldu7y/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
@@ -488,8 +485,6 @@
 | **General Motors** | 2027 Summer Intern - AI/ML Engineer - Autonomous Vehicles | Sunnyvale, CA (hybrid) | \$10K to \$12K/mo | Oct&nbsp;28 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/odtk0hu3x/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/odtk0hu3x/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Verition Group LLC Internships** | 2027 Internship - AI Associate: Equity Long/Short | New York City, NY | \$140K to \$160K/yr | Oct&nbsp;28 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/ny0tfooa6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ny0tfooa6/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Intuitive** | AI Research Intern 🎓 | Sunnyvale, CA |  | Oct&nbsp;28 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/o2ez3uz2l/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/o2ez3uz2l/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Valmont** | AI & Data Engineering Intern | Omaha, NE |  | Oct&nbsp;27 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/nwlivg8s6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/nwlivg8s6/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **T-Mobile** | Summer 2027 Assoc AI Engineer Internship | Overland Park, KS | \$27 to \$50/hr | Oct&nbsp;27 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s2ngvk6gs/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s2ngvk6gs/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
@@ -497,6 +492,8 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Indianapolis Colts** | Business Analytics Intern (2027-2028 Season) | Indianapolis, IN |  | Dec&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/uzerztnmn/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uzerztnmn/?utm_source=github&utm_medium=list&utm_campaign=internships) |
+| **Cp87** | Intern - Marketing Analytics | Charlotte, NC |  | Dec&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/uzdpysp80/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uzdpysp80/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Port Authority of NY & NJ** | Summer Intern, Data Analysis & Performance Reporting | Jersey City, NJ (hybrid) | \$18 to \$30/hr | Dec&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/uyymo7gq2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uyymo7gq2/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Landmark Credit Union** | Intern, Data Analytics | Brookfield, WI |  | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/utwphyt8k/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/utwphyt8k/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Legend Biotech US** | Process Data Analyst Intern | Somerset, NJ |  | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/uuzfbxy56/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uuzfbxy56/?utm_source=github&utm_medium=list&utm_campaign=internships) |
@@ -619,7 +616,6 @@
 | **Divergent** | Summer 2027 Business Intelligence Intern | Torrance, CA | \$39 to \$45/hr | Oct&nbsp;30 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/ok8zhmtju/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ok8zhmtju/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Jain Global** | Data Engineer Intern 🎓 | New York City, NY | \$182K to \$234K/yr | Oct&nbsp;29 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s4p1hbk84/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s4p1hbk84/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **IAT Insurance Group** | Data Engineering & Visualization Internship | Raleigh, NC (hybrid) |  | Oct&nbsp;28 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s48smqdku/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s48smqdku/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Federal Home Loan Bank of Indianapolis** | MPP Data Analytics Intern | Indianapolis, IN (hybrid) |  | Oct&nbsp;27 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/nw91vwcu2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/nw91vwcu2/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
@@ -768,7 +764,6 @@
 | **Cloudflare** | Product Manager Intern (2027) - Austin, TX | TX |  | Oct&nbsp;29 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/obrniiuja/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/obrniiuja/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Uline** | UX Internship - Summer 2027 | Pleasant Prairie, WI |  | Oct&nbsp;28 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/o3ylpqb26/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/o3ylpqb26/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **PTC** | UI/UX Designer Intern (Summer 2027) | San Mateo, CA | \$32 to \$36/hr | Oct&nbsp;28 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/ocremqqgn/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ocremqqgn/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Sonos** | User Experience Intern | Seattle, WA |  | Oct&nbsp;27 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/o420tp3gw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/o420tp3gw/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
@@ -776,6 +771,8 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Facllc** | Mechanical Engineer Intern | Boston, MA +13 |  | Dec&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/uzd5xug9o/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uzd5xug9o/?utm_source=github&utm_medium=list&utm_campaign=internships) |
+| **K&S** | Intern, BB Process Engineering | Fort Washington, PA |  | Dec&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/uz8e2fxff/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uz8e2fxff/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **nLIGHT** | Optical Engineering Intern | Camas, WA | \$26 to \$28/hr | Dec&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/uz2nql6c2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uz2nql6c2/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Port Authority of NY & NJ** | Summer Intern, Electrical Engineering | New York City, NY (hybrid) | \$18 to \$30/hr | Dec&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/uyympqrfz/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uyympqrfz/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **SAIC** | Aerospace Engineering Intern | El Segundo, CA |  | Dec&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/uyoy35myk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uyoy35myk/?utm_source=github&utm_medium=list&utm_campaign=internships) |
@@ -1070,7 +1067,6 @@
 | **Howmet Aerospace** | Interns - Manufacturing Engineer - Whitehall, MI (Summer 2027) | Whitehall, MI |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r3qp3f6xi/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r3qp3f6xi/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Ralliant** | Manufacturing Engineering Intern - Summer 2027 | Plainville, CT |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r3gjss9q4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r3gjss9q4/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Facllc** | Mechanical Engineer Intern E&U | Boston, MA |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r3agbuker/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r3agbuker/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| ↳ | Mechanical Engineer Intern | Atlanta, GA +13 |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r3agatw6z/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r3agatw6z/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Mechanical Engineer Intern-Energy & Utilities | Chapel Hill, NC |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r3ag6bcme/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r3ag6bcme/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Electrical Engineer Intern-Power Systems | Chapel Hill, NC |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r3ag396rg/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r3ag396rg/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Process Engineer Intern | Chapel Hill, NC +2 |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r3afm81lc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r3afm81lc/?utm_source=github&utm_medium=list&utm_campaign=internships) |
@@ -1154,12 +1150,6 @@
 | **Arc Boat Company** | Manufacturing Engineering Intern | Torrance, CA | \$36/hr | Oct&nbsp;28 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/o1wqp8nk0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/o1wqp8nk0/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Nordson** | Manufacturing Engineering Intern | Salem, NH |  | Oct&nbsp;28 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s3gcl4f5d/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s3gcl4f5d/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Mayo Clinic** | Graduate Engineering Intern - Electronics | Rochester, MN |  | Oct&nbsp;28 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/nqd3wtkc0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/nqd3wtkc0/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Dover** | Robotic Manufacturing Intern | Chester, VA |  | Oct&nbsp;27 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s2gkdphl4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s2gkdphl4/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Booz Allen** | Design and Verification Engineer Intern <kbd>clearance</kbd> | Beavercreek, OH (hybrid) | \$55K to \$126K/yr | Oct&nbsp;27 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/o5ld4a9vh/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/o5ld4a9vh/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Austal USA** | Electrical Engineering Intern | Mobile, AL |  | Oct&nbsp;27 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/nv6ws3g6m/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/nv6ws3g6m/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Applied Materials** | Summer 2027 Mechanical Engineering Intern- Bachelor's (Chandler, AZ) | Chandler, AZ |  | Oct&nbsp;27 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/o0wjqfziw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/o0wjqfziw/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Apogee Architectural Metals** | Summer Intern - Process Engineer | Faribault, MN +1 | \$23 to \$25/hr | Oct&nbsp;27 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/o5a95xhw7/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/o5a95xhw7/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| ↳ | Summer Intern - Controls Engineer | Faribault, MN | \$23 to \$25/hr | Oct&nbsp;27 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/o5a94dw7w/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/o5a94dw7w/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
@@ -1307,7 +1297,6 @@
 | **SharkNinja** | Spring 2027: Product Design Engineering Co-op, Advanced Development (January to June) | Needham, MA | \$27 to \$36/hr | Oct&nbsp;28 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/o1wr899vv/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/o1wr899vv/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Spring 2027: Mechanical Engineering Co-op, Ninja (January to June) | Needham, MA | \$30 to \$36/hr | Oct&nbsp;28 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/o1wr7sxzs/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/o1wr7sxzs/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Wabtec** | Wabtec Spring 2027 Software Engineering Co-Op (10-Week) | Schenectady, NY | \$19 to \$33/hr | Oct&nbsp;27 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/nt7cs4q8h/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/nt7cs4q8h/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Nidec** | Application Engineering Co-Op | St. Louis, MO |  | Oct&nbsp;27 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/nvti9prl6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/nvti9prl6/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
