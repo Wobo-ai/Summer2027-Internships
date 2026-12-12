@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,250 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 12, 2026, 3:52 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,248 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 12, 2026, 4:17 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (285) · [AI and ML](#ai-and-ml-internships) (188) · [Data](#data-internships) (127) · [Security](#security-internships) (53) · [Product and design](#product-and-design-internships) (79) · [Hardware](#hardware-internships) (380) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (138) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (283) · [AI and ML](#ai-and-ml-internships) (188) · [Data](#data-internships) (127) · [Security](#security-internships) (53) · [Product and design](#product-and-design-internships) (79) · [Hardware](#hardware-internships) (380) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (138) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -34,8 +34,7 @@
 | **ASML** | Internship-EUV Software Engineer | San Diego, CA | \$17 to \$53/hr | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/v1947voth/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v1947voth/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Samsung Research America Internship** | 2027 Summer Intern, Software Engineer, Knox Security 🎓 | Mountain View, CA | \$44 to \$63/hr | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/uvryvq76m/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uvryvq76m/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **GreenLancer** | Software Engineer Intern - Summer 2027 Internship | Detroit, MI |  | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/uqf5grjcn/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uqf5grjcn/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Trimble** | DevOps Engineering Intern | Lake Oswego, OR | \$23 to \$34/hr | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/uyyn6vkri/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uyyn6vkri/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| ↳ | Software Testing Engineer Intern | Westminster, CO | \$23 to \$28/hr | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/uyyn5bdvm/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uyyn5bdvm/?utm_source=github&utm_medium=list&utm_campaign=internships) |
+| **Trimble** | Software Testing Engineer Intern | Westminster, CO | \$23 to \$28/hr | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/uyyn5bdvm/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uyyn5bdvm/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **The Home Depot** | 2027 Summer Internship - Software Engineering | GA (remote) | \$24 to \$27/hr | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/uvjp8po05/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uvjp8po05/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Salesforce** | Summer 2027 Intern - DevOps Engineer - Security & Government | San Francisco, CA | \$43 to \$52/hr | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/ux6k5iat0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ux6k5iat0/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Northrop Grumman** | 2027 Systems Engineering Intern – Apopka FL <kbd>clearance</kbd> | Apopka, FL | \$19 to \$34/hr | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/uswpsnttu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uswpsnttu/?utm_source=github&utm_medium=list&utm_campaign=internships) |
@@ -297,7 +296,6 @@
 | ↳ | Intern - Software Engineer, CPU Profiler (NTD) | Redmond, WA | \$45/hr | Oct&nbsp;28 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/o31ikwuma/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/o31ikwuma/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Intern - Software Engineer, CPU Debugger (NTD) | Redmond, WA | \$45/hr | Oct&nbsp;28 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/o31ij8hca/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/o31ij8hca/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Intern - Software Engineer, DevOps (NTD) | Redmond, WA | \$45/hr | Oct&nbsp;28 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/o31ilko5o/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/o31ilko5o/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Garda Capital Partners** | Software Engineer Intern (C#) | Wayzata, MN | \$45/hr | Oct&nbsp;28 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/obr0awea0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/obr0awea0/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
