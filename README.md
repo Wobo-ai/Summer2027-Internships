@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,234 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 12, 2026, 4:17 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,232 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 12, 2026, 4:17 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (275) · [AI and ML](#ai-and-ml-internships) (187) · [Data](#data-internships) (127) · [Security](#security-internships) (51) · [Product and design](#product-and-design-internships) (77) · [Hardware](#hardware-internships) (379) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (138) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (275) · [AI and ML](#ai-and-ml-internships) (186) · [Data](#data-internships) (127) · [Security](#security-internships) (51) · [Product and design](#product-and-design-internships) (77) · [Hardware](#hardware-internships) (378) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (138) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -481,7 +481,6 @@
 | **Astera Labs** | SG&A AI Implementation Intern | San Jose, CA | \$45 to \$57/hr | Oct&nbsp;30 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/ohonzbznx/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ohonzbznx/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **University of Miami** | Data Science & AI Intern | Miami, FL (hybrid) |  | Oct&nbsp;29 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/ome4n4cjj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ome4n4cjj/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Salesforce** | AI Labs Summer Internship, Emerging Talent | San Francisco, CA | \$53 to \$57/hr | Oct&nbsp;29 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/ogffhjoxs/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ogffhjoxs/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **USAFacts** | AI & Software Engineering Intern | Bellevue, WA (hybrid) | \$38/hr | Oct&nbsp;28 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s5sorewnv/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s5sorewnv/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
@@ -1143,7 +1142,6 @@
 | **Kimball Electronics** | Manufacturing Engineer Intern | Indianapolis, IN |  | Oct&nbsp;29 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s4joq6843/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s4joq6843/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Applied Materials** | Summer 2027 Mechanical Engineer Intern- Bachelor's / Master's (Santa Clara, CA) | Santa Clara, CA |  | Oct&nbsp;29 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/ormeek3bo/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ormeek3bo/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Summer 2027 Electrical Radio Frequency Engineer Intern- Master's/PhD (Santa Clara, CA) 🎓 | Santa Clara, CA |  | Oct&nbsp;29 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/orme9j42m/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/orme9j42m/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Arc Boat Company** | Manufacturing Engineering Intern | Torrance, CA | \$36/hr | Oct&nbsp;28 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/o1wqp8nk0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/o1wqp8nk0/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
