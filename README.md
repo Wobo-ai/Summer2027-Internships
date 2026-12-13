@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,213 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 13, 2026, 12:54 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,211 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 13, 2026, 1:50 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (267) · [AI and ML](#ai-and-ml-internships) (185) · [Data](#data-internships) (125) · [Security](#security-internships) (51) · [Product and design](#product-and-design-internships) (76) · [Hardware](#hardware-internships) (373) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (136) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (266) · [AI and ML](#ai-and-ml-internships) (184) · [Data](#data-internships) (125) · [Security](#security-internships) (51) · [Product and design](#product-and-design-internships) (76) · [Hardware](#hardware-internships) (373) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (136) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -279,7 +279,6 @@
 | ↳ | Intern - Software Engineer, Graphics (NTD) | Redmond, WA | \$45/hr | Oct&nbsp;30 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/okkqeeurb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/okkqeeurb/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Garda Capital Partners** | Infrastructure Engineer Intern | Wayzata, MN | \$40/hr | Oct&nbsp;30 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/okdoxal47/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/okdoxal47/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **RTX** | Systems Engineer Intern (Summer 2027) - Tac Comm - Onsite <kbd>clearance</kbd> | Cedar Rapids, IA | \$37K to \$82K/yr | Oct&nbsp;29 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/oshz21r9r/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/oshz21r9r/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Nintendo** | Intern - Software Engineer, Connectivity (NTD) | Redmond, WA | \$45/hr | Oct&nbsp;29 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/obw96nbsm/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/obw96nbsm/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
@@ -452,7 +451,6 @@
 | **Samsung** | Samsung Care AI Data Analytic Intern | Plano, TX |  | Nov&nbsp;5 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/qad0yc8uo/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/qad0yc8uo/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Palantir Technologies** | Software Engineer, Internship - Sovereign AI Systems | New York City, NY | \$11K/mo | Nov&nbsp;5 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/ptj2minvc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ptj2minvc/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **PayPal** | Machine Learning Engineer PhD Intern - Summer 2027 🎓 | San Jose, CA (hybrid) | \$59 to \$66/hr | Nov&nbsp;4 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/pspknuv8d/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/pspknuv8d/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Smith+Nephew** | Intern AI Engineer R&D | Andover, MA (hybrid) | \$27 to \$32/hr | Nov&nbsp;3 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/prf6piq9v/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/prf6piq9v/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **NVIDIA** | Deep Learning Scientist Intern, LLM, Multimodal and Agentic AI - Summer 2027 🎓 | Santa Clara, CA | \$20 to \$94/hr | Nov&nbsp;3 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/pkxv0cdj6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/pkxv0cdj6/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Bose** | DSP/ML Research Engineer Intern \| Summer 2027 🎓 | United States | \$40 to \$51/hr | Nov&nbsp;3 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/ps9ehogm9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ps9ehogm9/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **ABB** | AI Engineering, Business Systems Intern- Summer 2027 | NC (hybrid) | \$20 to \$34/hr | Nov&nbsp;3 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/scl7k1mat/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/scl7k1mat/?utm_source=github&utm_medium=list&utm_campaign=internships) |
