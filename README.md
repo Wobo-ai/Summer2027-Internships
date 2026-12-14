@@ -5,7 +5,7 @@
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (258) · [AI and ML](#ai-and-ml-internships) (178) · [Data](#data-internships) (126) · [Security](#security-internships) (51) · [Product and design](#product-and-design-internships) (72) · [Hardware](#hardware-internships) (352) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (130) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (257) · [AI and ML](#ai-and-ml-internships) (178) · [Data](#data-internships) (125) · [Security](#security-internships) (51) · [Product and design](#product-and-design-internships) (72) · [Hardware](#hardware-internships) (353) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (131) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -270,7 +270,6 @@
 | **Astro Mechanica** | Software Engineering Intern | San Francisco, CA |  | Nov&nbsp;2 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/p3nzdupg1/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/p3nzdupg1/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Zoox** | Software Engineer Intern, Software Systems \[Summer 2027\] | Foster City, CA (hybrid) | \$7K to \$10K/mo | Oct&nbsp;30 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/pz9634yho/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/pz9634yho/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Software Engineer Intern, Software Platforms & Product \[Summer 2027\] | Foster City, CA (hybrid) | \$7K to \$10K/mo | Oct&nbsp;30 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/pz9627xh0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/pz9627xh0/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| ↳ | Software Engineer Intern, Autonomy Software \[Summer 2027\] 🎓 | Foster City, CA (hybrid) | \$7K to \$11K/mo | Oct&nbsp;30 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/pz961dwc7/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/pz961dwc7/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
@@ -588,7 +587,6 @@
 | **Divergent** | Summer 2027 Production Business Intelligence Intern | Torrance, CA |  | Nov&nbsp;2 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/p8qhm7uud/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/p8qhm7uud/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **SAP IT Business Systeme** | SAP iXp Intern - Data Analytics | Newtown Square, PA (hybrid) |  | Nov&nbsp;2 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/p4annpsr6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/p4annpsr6/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Firework** | Data Engineer Intern | San Mateo, CA | \$20 to \$25/hr | Oct&nbsp;30 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/of1zbcvxk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/of1zbcvxk/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Divergent** | Summer 2027 Business Intelligence Intern | Torrance, CA | \$39 to \$45/hr | Oct&nbsp;30 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/ok8zhmtju/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ok8zhmtju/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
@@ -733,6 +731,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Tiffany** | Internship - Manufacturing / Process Engineer | Pelham, NY | \$25/hr | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/vdbf1v0tr/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vdbf1v0tr/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Parsons** | Electrical Engineering Intern - Summer 2027 | Huntsville, AL | \$23 to \$40/hr | Dec&nbsp;13 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/vcxjilpic/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vcxjilpic/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Terranova** | Mechanical/Test Engineering Intern – Summer 2027 | Berkeley, CA | \$25 to \$35/hr | Dec&nbsp;12 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/v3n3xg9f3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v3n3xg9f3/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Base Power Company** | Electrical Engineering Intern | San Carlos, CA | \$32 to \$38/hr | Dec&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/v3n41stcn/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v3n41stcn/?utm_source=github&utm_medium=list&utm_campaign=internships) |
@@ -1092,6 +1091,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Trimble** | Mechanical Engineering Co-Op | Dayton, OH | \$21 to \$27/hr | Dec&nbsp;13 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/veg4wapy3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/veg4wapy3/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Hologic** | Co-op, Software Engineer | Marlborough, MA | \$26 to \$28/hr | Dec&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/uyms9126m/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uyms9126m/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Electrical Engineering Co-op | Marlborough, MA | \$26 to \$28/hr | Dec&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/uyms5ifk9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uyms5ifk9/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Chemours** | Mechanical Engineer Co-op | WV |  | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/v18kykzf6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v18kykzf6/?utm_source=github&utm_medium=list&utm_campaign=internships) |
