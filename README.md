@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,200 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 13, 2026, 3:25 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,198 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 13, 2026, 3:25 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (265) · [AI and ML](#ai-and-ml-internships) (182) · [Data](#data-internships) (124) · [Security](#security-internships) (51) · [Product and design](#product-and-design-internships) (75) · [Hardware](#hardware-internships) (368) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (135) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (265) · [AI and ML](#ai-and-ml-internships) (182) · [Data](#data-internships) (124) · [Security](#security-internships) (51) · [Product and design](#product-and-design-internships) (75) · [Hardware](#hardware-internships) (366) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (135) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -1111,8 +1111,6 @@
 | **Base Power Company** | Manufacturing Test Engineering Intern | Austin, TX |  | Oct&nbsp;30 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/oe9wwaa33/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/oe9wwaa33/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Commonwealth Fusion Systems** | Intern - R&D Test Engineer - Spring or Summer 2027 | Devens, MA |  | Oct&nbsp;30 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/oevcnz801/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/oevcnz801/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **WSP** | Electrical Engineering Intern (Substation) - Summer 2027 | Burnsville, MN | \$23 to \$30/hr | Oct&nbsp;30 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/ocfibh70f/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ocfibh70f/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Stratolaunch** | Manufacturing (Electrical) Engineering Intern Summer 2027 | Mojave, CA | \$33 to \$38/hr | Oct&nbsp;30 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/obnf9r8q2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/obnf9r8q2/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| ↳ | Manufacturing Engineering Intern Summer 2027 | Mojave, CA | \$33 to \$38/hr | Oct&nbsp;30 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/obnfav7ap/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/obnfav7ap/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
