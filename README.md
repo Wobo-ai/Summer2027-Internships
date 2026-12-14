@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,185 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 14, 2026, 4:48 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,183 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 14, 2026, 4:48 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (263) · [AI and ML](#ai-and-ml-internships) (180) · [Data](#data-internships) (125) · [Security](#security-internships) (51) · [Product and design](#product-and-design-internships) (74) · [Hardware](#hardware-internships) (358) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (134) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (263) · [AI and ML](#ai-and-ml-internships) (180) · [Data](#data-internships) (125) · [Security](#security-internships) (51) · [Product and design](#product-and-design-internships) (74) · [Hardware](#hardware-internships) (357) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (133) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -1098,7 +1098,6 @@
 | **LaBella Associates** | Mechanical Engineer Intern | Buffalo, NY | \$18 to \$20/hr | Oct&nbsp;31 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/ogkoywxyk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ogkoywxyk/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Applied Materials** | 2027 Summer Process Engineer Intern - BS or MS (Gloucester, MA) | Gloucester, MA | \$31 to \$41/hr | Oct&nbsp;30 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/ormdhgf8g/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ormdhgf8g/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Base Power Company** | Manufacturing Test Engineering Intern | Austin, TX |  | Oct&nbsp;30 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/oe9wwaa33/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/oe9wwaa33/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Commonwealth Fusion Systems** | Intern - R&D Test Engineer - Spring or Summer 2027 | Devens, MA |  | Oct&nbsp;30 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/oevcnz801/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/oevcnz801/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
@@ -1239,7 +1238,6 @@
 | **Gorbel** | Mechanical Engineering Co-Op | NY | \$20/hr | Nov&nbsp;1 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s4fucngdy/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s4fucngdy/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Anduril Industries** | Fall 2027 Manufacturing Engineer Co-op | Ashville, OH | \$28 to \$45/hr | Oct&nbsp;30 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/oki9kwq1d/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/oki9kwq1d/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Lila Sciences** | Co-Op, AI-Driven Equation Discovery 🎓 | Cambridge, MA |  | Oct&nbsp;30 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/okkuveiym/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/okkuveiym/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **SharkNinja** | Spring 2027: HW UX/UI Design Co-op (January through June) | Needham, MA (hybrid) | \$28 to \$34/hr | Oct&nbsp;30 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/ojeacycbd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ojeacycbd/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
