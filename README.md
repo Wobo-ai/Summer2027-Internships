@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,189 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 14, 2026, 2:52 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,187 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 14, 2026, 3:41 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (263) · [AI and ML](#ai-and-ml-internships) (181) · [Data](#data-internships) (125) · [Security](#security-internships) (51) · [Product and design](#product-and-design-internships) (75) · [Hardware](#hardware-internships) (360) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (134) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (263) · [AI and ML](#ai-and-ml-internships) (181) · [Data](#data-internships) (125) · [Security](#security-internships) (51) · [Product and design](#product-and-design-internships) (75) · [Hardware](#hardware-internships) (358) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (134) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -932,7 +932,6 @@
 | **Motorola Solutions** | Electrical Engineering Intern-Summer 2027 | Plantation, FL |  | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s7t6mpfsb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s7t6mpfsb/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **IMEG** | Electrical Engineering Intern \| Independence, OH | Cleveland, OH | \$22 to \$24/hr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s785xkupv/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s785xkupv/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Electrical Engineering Intern \| Idaho Falls, ID | Idaho Falls, ID |  | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s785vtbug/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s785vtbug/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **ASML** | Internship - Mechanical Analysis Engineer | Wilton, CT | \$18 to \$48/hr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s2rx3m2to/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s2rx3m2to/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Samsung Semiconductor** | Intern, SSD Firmware Engineer | San Jose, CA | \$28 to \$68/hr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s1i3nqtu6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s1i3nqtu6/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Cummins** | EATON - Mechanical Engineering Internship (ECJV) | Galesburg, MI |  | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rxtow7ubs/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rxtow7ubs/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **DLR Group** | Mechanical Engineering Intern \| Summer 2027 | Chicago, IL | \$20 to \$26/hr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s65w617i5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s65w617i5/?utm_source=github&utm_medium=list&utm_campaign=internships) |
@@ -1102,7 +1101,6 @@
 | **Applied Materials** | 2027 Summer Process Engineer Intern - BS or MS (Gloucester, MA) | Gloucester, MA | \$31 to \$41/hr | Oct&nbsp;30 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/ormdhgf8g/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ormdhgf8g/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Base Power Company** | Manufacturing Test Engineering Intern | Austin, TX |  | Oct&nbsp;30 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/oe9wwaa33/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/oe9wwaa33/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Commonwealth Fusion Systems** | Intern - R&D Test Engineer - Spring or Summer 2027 | Devens, MA |  | Oct&nbsp;30 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/oevcnz801/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/oevcnz801/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **WSP** | Electrical Engineering Intern (Substation) - Summer 2027 | Burnsville, MN | \$23 to \$30/hr | Oct&nbsp;30 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/ocfibh70f/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ocfibh70f/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
