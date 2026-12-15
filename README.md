@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,162 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 14, 2026, 4:49 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,154 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 14, 2026, 4:49 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (255) · [AI and ML](#ai-and-ml-internships) (178) · [Data](#data-internships) (124) · [Security](#security-internships) (51) · [Product and design](#product-and-design-internships) (72) · [Hardware](#hardware-internships) (351) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (131) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (255) · [AI and ML](#ai-and-ml-internships) (178) · [Data](#data-internships) (124) · [Security](#security-internships) (43) · [Product and design](#product-and-design-internships) (72) · [Hardware](#hardware-internships) (351) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (131) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -634,14 +634,6 @@
 | ↳ | Critical Infrastructure Analysis Graduate Intern - Cyber and Critical Infrastructure Summer Institute - Summer 2027 | Livermore, CA | \$10K/mo | Nov&nbsp;3 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/phei9n77b/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/phei9n77b/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Cybersecurity Graduate Intern - Cyber and Critical Infrastructure Summer Institute - Summer 2027 | Livermore, CA | \$10K/mo | Nov&nbsp;3 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/pheibodmw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/pheibodmw/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **EMC Insurance** | Cybersecurity Intern | Iowa City, IA (hybrid) |  | Nov&nbsp;2 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s4s0axsib/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s4s0axsib/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Tevora** | Cybersecurity Internship Summer 2027 - Threat | Irvine, CA |  | Oct&nbsp;30 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s4g7mg6er/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s4g7mg6er/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| ↳ | Cybersecurity Internship Summer 2027 - Solutions | Irvine, CA |  | Oct&nbsp;30 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s4g7kwyvb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s4g7kwyvb/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| ↳ | Cybersecurity Internship Summer 2027 - Systems and Organizations Controls (SOC) | Irvine, CA |  | Oct&nbsp;30 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s4g7l7108/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s4g7l7108/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| ↳ | Cybersecurity Internship Summer 2027 - Payments | Fairfax, VA |  | Oct&nbsp;30 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s4g7jwyqf/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s4g7jwyqf/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| ↳ | Cybersecurity Internship Summer 2027 - International Organization for Standardization (ISO) | Irvine, CA |  | Oct&nbsp;30 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s4g7ifim4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s4g7ifim4/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| ↳ | Cybersecurity Internship Summer 2027 - Healthcare | Irvine, CA |  | Oct&nbsp;30 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s4g7h3w2g/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s4g7h3w2g/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| ↳ | Cybersecurity Internship Summer2027 - Federal | Fairfax, VA |  | Oct&nbsp;30 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s4g7nk774/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s4g7nk774/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| ↳ | Cybersecurity Internship Summer 2027 - Enterprise Risk Management | Irvine, CA |  | Oct&nbsp;30 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s4g7gsn2c/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s4g7gsn2c/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
