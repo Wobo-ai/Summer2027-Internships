@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,175 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 16, 2026, 5:17 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,178 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 16, 2026, 7:10 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (254) · [AI and ML](#ai-and-ml-internships) (187) · [Data](#data-internships) (127) · [Security](#security-internships) (42) · [Product and design](#product-and-design-internships) (74) · [Hardware](#hardware-internships) (359) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (132) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (254) · [AI and ML](#ai-and-ml-internships) (189) · [Data](#data-internships) (127) · [Security](#security-internships) (42) · [Product and design](#product-and-design-internships) (75) · [Hardware](#hardware-internships) (359) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (132) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -274,8 +274,10 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Ralliant** | AI Product Quality & Innovation Intern (Summer 2027) | Beaverton, OR |  | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/vl4nb112m/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vl4nb112m/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Mouser** | Artificial Intelligence Development Intern | Mansfield, TX |  | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/vkr5qyezk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vkr5qyezk/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Empire State Realty Trust** | AI Intern | New York City, NY | \$23/hr | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/vlun89av9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vlun89av9/?utm_source=github&utm_medium=list&utm_campaign=internships) |
+| **iManage** | Applied AI Intern 🎓 | Chicago, IL | \$27 to \$45/hr | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/vl46ruzgp/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vl46ruzgp/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **apexanalytix** | AI Engineer Intern | Greensboro, NC |  | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/vjzgynknk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vjzgynknk/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Woven by Toyota** | Machine Learning Platform Engineer (Internship) | Palo Alto, CA (hybrid) | \$30 to \$55/hr | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/vjxccm8nz/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vjxccm8nz/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Silna Health** | Applied AI Engineer Intern | New York City, NY |  | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/vjkbxpnm5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vjkbxpnm5/?utm_source=github&utm_medium=list&utm_campaign=internships) |
@@ -651,6 +653,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Akamai** | Intern - Product Management | Hybrid |  | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/vl3vmlakm/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vl3vmlakm/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Oscar Health** | Technical Product Manager Intern | New York City, NY (hybrid) | \$52/hr | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/vn1ec6mwy/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vn1ec6mwy/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Boardwalk Pipelines** | Innovation & Product Management Intern | Houston, TX |  | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/vf7q4z41c/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vf7q4z41c/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Samsung** | Product Management Intern | Plano, TX |  | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/viqe0oda0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/viqe0oda0/?utm_source=github&utm_medium=list&utm_campaign=internships) |
