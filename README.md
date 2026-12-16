@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,181 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 15, 2026, 6:38 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,180 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 15, 2026, 6:38 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (255) · [AI and ML](#ai-and-ml-internships) (189) · [Data](#data-internships) (128) · [Security](#security-internships) (40) · [Product and design](#product-and-design-internships) (73) · [Hardware](#hardware-internships) (360) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (136) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (255) · [AI and ML](#ai-and-ml-internships) (189) · [Data](#data-internships) (128) · [Security](#security-internships) (40) · [Product and design](#product-and-design-internships) (73) · [Hardware](#hardware-internships) (360) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (135) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -1162,7 +1162,6 @@
 | **GF** | Process Engineering Intern/Co-op | Apple Valley, MN |  | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/trko29877/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/trko29877/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **ASML** | Internship - Industrial / Mechanical Engineer (Co-op) | Wilton, CT | \$18 to \$48/hr | Nov&nbsp;24 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/sznsn2agj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sznsn2agj/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Ancestry** | Product Manager Co-op – DNA to Family History (Bridges) | Remote (US) |  | Nov&nbsp;24 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/szszmg069/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/szszmg069/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Rubrik** | Product Management Intern (MSP), Winter 2027 🎓 | Palo Alto, CA |  | Nov&nbsp;24 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/sv77t5dci/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sv77t5dci/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **QuEra Computing, Inc.** | Site Reliability Engineer Co-op | Boston, MA | \$35 to \$45/hr | Nov&nbsp;24 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/sv57fyrki/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sv57fyrki/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Exowatt** | Mechanical Engineering Spring Intern (Austin, TX) | Austin, TX |  | Nov&nbsp;23 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/srf7wpsb6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/srf7wpsb6/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Mechanical Engineering Spring Intern (Miami, FL) | Miami, FL |  | Nov&nbsp;23 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/srf7xld12/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/srf7xld12/?utm_source=github&utm_medium=list&utm_campaign=internships) |
