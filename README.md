@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,179 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 17, 2026, 5:10 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,177 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 17, 2026, 5:10 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (251) · [AI and ML](#ai-and-ml-internships) (199) · [Data](#data-internships) (131) · [Security](#security-internships) (42) · [Product and design](#product-and-design-internships) (74) · [Hardware](#hardware-internships) (358) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (124) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (251) · [AI and ML](#ai-and-ml-internships) (199) · [Data](#data-internships) (131) · [Security](#security-internships) (42) · [Product and design](#product-and-design-internships) (74) · [Hardware](#hardware-internships) (358) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (122) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -1112,7 +1112,6 @@
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | **Vertiv** | Electrical Engineering Intern (Spring/Winter 2027) | United States |  | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/vvsv2d8dm/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vvsv2d8dm/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Honeywell** | Full Stack Software Engineer Co-op - Masters (Atlanta, GA) | Atlanta, GA | \$20 to \$45/hr | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/vv414iye3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vv414iye3/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **DLR Group** | Mechanical Engineering Intern \| Spring 2027 | Cleveland, OH | \$20 to \$26/hr | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/vtfgou594/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vtfgou594/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **WSP** | Mechanical Engineering Intern - Spring 2027 | Gainesville, FL |  | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/vsznjzuq1/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vsznjzuq1/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **WSP** | Electrical Engineering Intern - Winter / Spring 2027 | Oradell, NJ | \$25 to \$32/hr | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/vowwlmfwf/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vowwlmfwf/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Nightwing** | Software Developer Intern/Coop <kbd>clearance</kbd> | Huntsville, AL |  | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/vsnj3ihwm/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vsnj3ihwm/?utm_source=github&utm_medium=list&utm_campaign=internships) |
@@ -1233,7 +1232,6 @@
 | **AECOM** | Internship and Entry-Level Graduate Opportunities - California State University, Sacramento Fall 2026 Engineering & Computer Science Career Fair | Sacramento, CA |  | Nov&nbsp;4 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/pr6244led/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/pr6244led/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Jomboy Media** | Business Intelligence Intern - Spring 2027 | New York City, NY |  | Nov&nbsp;3 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s64df9fng/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s64df9fng/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Rise Robotics** | Mechanical & Test Engineer (Spring 2027) | Somerville, MA |  | Nov&nbsp;3 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/p5fugq4im/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/p5fugq4im/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Figure** | Integration & Test - Mechanical Engineering Intern \[Winter 2027\] | San Jose, CA | \$40 to \$45/hr | Nov&nbsp;2 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/p8zaxtkqe/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/p8zaxtkqe/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
