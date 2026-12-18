@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,174 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 18, 2026, 4:52 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,173 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 18, 2026, 4:52 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (250) · [AI and ML](#ai-and-ml-internships) (199) · [Data](#data-internships) (131) · [Security](#security-internships) (44) · [Product and design](#product-and-design-internships) (73) · [Hardware](#hardware-internships) (358) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (119) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (250) · [AI and ML](#ai-and-ml-internships) (199) · [Data](#data-internships) (131) · [Security](#security-internships) (44) · [Product and design](#product-and-design-internships) (73) · [Hardware](#hardware-internships) (357) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (119) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -1102,7 +1102,6 @@
 | **Badger Meter** | Firmware Test Engineer Intern | Milwaukee, WI |  | Nov&nbsp;3 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/psrdoibkh/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/psrdoibkh/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **AtkinsRéalis** | Building Mechanical Engineering Intern - Summer 2027 | East Lansing, MI | \$25 to \$31/hr | Nov&nbsp;3 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/pseomss9z/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/pseomss9z/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **CRB** | Process Engineer Intern (Summer 2027) | Irvine, CA |  | Nov&nbsp;3 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/pgz9arapn/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/pgz9arapn/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Braskem** | Mechanical Engineer Intern | Marcus Hook, PA |  | Nov&nbsp;3 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/uppnxjbvr/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uppnxjbvr/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
