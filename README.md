@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,164 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 18, 2026, 4:14 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,162 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 18, 2026, 4:14 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (248) · [AI and ML](#ai-and-ml-internships) (197) · [Data](#data-internships) (132) · [Security](#security-internships) (44) · [Product and design](#product-and-design-internships) (72) · [Hardware](#hardware-internships) (354) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (117) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (248) · [AI and ML](#ai-and-ml-internships) (197) · [Data](#data-internships) (132) · [Security](#security-internships) (42) · [Product and design](#product-and-design-internships) (72) · [Hardware](#hardware-internships) (354) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (117) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -653,8 +653,6 @@
 | **Minitab** | Cybersecurity Intern (Summer 2027) | State College, PA |  | Nov&nbsp;10 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r6pvvoddu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r6pvvoddu/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **CareSource** | 2027 Summer Internship Program - Cybersecurity | Remote (US) |  | Nov&nbsp;4 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/q0r32twou/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/q0r32twou/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **LLNL** | Critical Infrastructure Analysis Undergraduate Intern - Cyber and Critical Infrastructure Summer Institute - Summer 2027 | Livermore, CA | \$23 to \$32/hr | Nov&nbsp;3 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/phei7jhcy/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/phei7jhcy/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| ↳ | Critical Infrastructure Analysis Graduate Intern - Cyber and Critical Infrastructure Summer Institute - Summer 2027 | Livermore, CA | \$10K/mo | Nov&nbsp;3 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/phei9n77b/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/phei9n77b/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| ↳ | Cybersecurity Graduate Intern - Cyber and Critical Infrastructure Summer Institute - Summer 2027 | Livermore, CA | \$10K/mo | Nov&nbsp;3 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/pheibodmw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/pheibodmw/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
