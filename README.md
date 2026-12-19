@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,162 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 18, 2026, 4:14 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,160 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 18, 2026, 4:14 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (248) · [AI and ML](#ai-and-ml-internships) (197) · [Data](#data-internships) (132) · [Security](#security-internships) (42) · [Product and design](#product-and-design-internships) (72) · [Hardware](#hardware-internships) (354) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (117) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (248) · [AI and ML](#ai-and-ml-internships) (197) · [Data](#data-internships) (131) · [Security](#security-internships) (41) · [Product and design](#product-and-design-internships) (72) · [Hardware](#hardware-internships) (354) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (117) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -481,7 +481,6 @@
 | **Lozier Corporation** | Enterprise Analytics Intern (Summer 2027) | Omaha, NE |  | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/w211xo06n/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w211xo06n/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Kontoor Brands** | Summer Intern - Data Scientist, Demand Planning | Greensboro, NC |  | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/vxcsuswg6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vxcsuswg6/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Global Partners LP** | Data Engineering Intern | Newton, MA | \$18/hr | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/vvxtetvpy/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vvxtetvpy/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Centene** | 2027 Health Equity Data Analyst Intern (Undergraduate) | Remote (US) | \$18 to \$26/hr | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/vw9i965vf/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vw9i965vf/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Red Bull** | 2027 Internship, Summer - Data Analytics & CRM | Harrison, NJ (remote) |  | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/vrybkupmo/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vrybkupmo/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Barracuda Networks Inc** | Data Engineer Intern | Campbell, CA (hybrid) | \$30 to \$40/hr | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/vps33v5gw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vps33v5gw/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Search Jobs - MTC Employment Careers** | Data Scientist - Paid Intern | Salt Lake City, UT (hybrid) |  | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/vpcl1hn5n/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vpcl1hn5n/?utm_source=github&utm_medium=list&utm_campaign=internships) |
@@ -652,7 +651,6 @@
 | **Austal USA** | Cybersecurity Intern | Mobile, AL |  | Nov&nbsp;10 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r8gpydags/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r8gpydags/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Minitab** | Cybersecurity Intern (Summer 2027) | State College, PA |  | Nov&nbsp;10 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r6pvvoddu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r6pvvoddu/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **CareSource** | 2027 Summer Internship Program - Cybersecurity | Remote (US) |  | Nov&nbsp;4 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/q0r32twou/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/q0r32twou/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **LLNL** | Critical Infrastructure Analysis Undergraduate Intern - Cyber and Critical Infrastructure Summer Institute - Summer 2027 | Livermore, CA | \$23 to \$32/hr | Nov&nbsp;3 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/phei7jhcy/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/phei7jhcy/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
