@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,169 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 19, 2026, 3:22 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,168 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 19, 2026, 3:22 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (252) · [AI and ML](#ai-and-ml-internships) (199) · [Data](#data-internships) (136) · [Security](#security-internships) (41) · [Product and design](#product-and-design-internships) (75) · [Hardware](#hardware-internships) (355) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (111) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (252) · [AI and ML](#ai-and-ml-internships) (199) · [Data](#data-internships) (136) · [Security](#security-internships) (41) · [Product and design](#product-and-design-internships) (75) · [Hardware](#hardware-internships) (355) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (110) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -1223,7 +1223,6 @@
 | **Shield** | June 2027 Co-Op - Software Engineer Intern | Dallas, TX |  | Nov&nbsp;5 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rnh4s3z49/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rnh4s3z49/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **RTX** | Systems Engineering Spring 2027 Co-op, Richardson, TX (Onsite) <kbd>clearance</kbd> | Richardson, TX |  | Nov&nbsp;4 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/q0qql2sa4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/q0qql2sa4/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Hargrove Engineers + Constructors** | Electrical & Instrumentation Co-Op | Mobile, AL |  | Nov&nbsp;4 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s3ab5psim/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s3ab5psim/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **AECOM** | Internship and Entry-Level Graduate Opportunities - California State University, Sacramento Fall 2026 Engineering & Computer Science Career Fair | Sacramento, CA |  | Nov&nbsp;4 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/pr6244led/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/pr6244led/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
