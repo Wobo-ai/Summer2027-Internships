@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,167 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 20, 2026, 12:51 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,166 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 20, 2026, 1:47 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (250) · [AI and ML](#ai-and-ml-internships) (199) · [Data](#data-internships) (139) · [Security](#security-internships) (42) · [Product and design](#product-and-design-internships) (78) · [Hardware](#hardware-internships) (349) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (110) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (250) · [AI and ML](#ai-and-ml-internships) (199) · [Data](#data-internships) (139) · [Security](#security-internships) (42) · [Product and design](#product-and-design-internships) (78) · [Hardware](#hardware-internships) (349) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (109) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -1133,8 +1133,7 @@
 | **Trimble** | Mechanical Engineering Co-Op | Dayton, OH | \$21 to \$27/hr | Dec&nbsp;13 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/veg4wapy3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/veg4wapy3/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Ingredion** | Process Engineering Co-Op (Controls) | Bedford Park, IL | \$22 to \$34/hr | Dec&nbsp;13 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/vitku0ho3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vitku0ho3/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **BorgWarner** | Manufacturing Engineering Co-op | Ithaca, NY | \$17 to \$25/hr | Dec&nbsp;13 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/visqydzz0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/visqydzz0/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Hologic** | Co-op, Software Engineer | Marlborough, MA | \$26 to \$28/hr | Dec&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/uyms9126m/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uyms9126m/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| ↳ | Electrical Engineering Co-op | Marlborough, MA | \$26 to \$28/hr | Dec&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/uyms5ifk9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uyms5ifk9/?utm_source=github&utm_medium=list&utm_campaign=internships) |
+| **Hologic** | Electrical Engineering Co-op | Marlborough, MA | \$26 to \$28/hr | Dec&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/uyms5ifk9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uyms5ifk9/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Chemours** | Mechanical Engineer Co-op | WV |  | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/v18kykzf6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v18kykzf6/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Electrical Engineer Co-Op | Parkersburg, WV |  | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/v18kwr7s5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v18kwr7s5/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Lexington Medical, Inc.** | Mechanical Engineering Co-Op | Bedford, MA | \$28 to \$36/hr | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/uvkb4b3dh/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uvkb4b3dh/?utm_source=github&utm_medium=list&utm_campaign=internships) |
