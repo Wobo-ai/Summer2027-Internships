@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,160 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 20, 2026, 12:51 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,160 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 20, 2026, 1:53 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (249) · [AI and ML](#ai-and-ml-internships) (199) · [Data](#data-internships) (138) · [Security](#security-internships) (42) · [Product and design](#product-and-design-internships) (78) · [Hardware](#hardware-internships) (346) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (108) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (249) · [AI and ML](#ai-and-ml-internships) (198) · [Data](#data-internships) (138) · [Security](#security-internships) (42) · [Product and design](#product-and-design-internships) (78) · [Hardware](#hardware-internships) (347) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (108) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -467,7 +467,6 @@
 | **Match Group** | Machine Learning Engineer Intern | Palo Alto, CA (hybrid) |  | Nov&nbsp;5 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/q7tuw0j8d/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/q7tuw0j8d/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Raft** | AI/ML Intern - Summer 2027 🎓 | McLean, VA (remote) | \$30 to \$40/hr | Nov&nbsp;5 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/pzi5144hs/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/pzi5144hs/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Samsung** | Samsung Care AI Data Analytic Intern | Plano, TX |  | Nov&nbsp;5 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/qad0yc8uo/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/qad0yc8uo/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Palantir Technologies** | Software Engineer, Internship - Sovereign AI Systems | New York City, NY | \$11K/mo | Nov&nbsp;5 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/ptj2minvc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ptj2minvc/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
@@ -754,6 +753,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Life Time** | Mechanical Engineering Intern | Corporate 2 | \$18 to \$24/hr | Dec&nbsp;19 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/wcgprayu8/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wcgprayu8/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Arcadis** | Electrical Engineer Intern | Columbus, OH (hybrid) +1 | \$22 to \$34/hr | Dec&nbsp;19 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/w79i3w7hn/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w79i3w7hn/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **WSP** | Early Career Electrical Engineer- Summer 2027 | Lawrenceville, NJ | \$68K to \$93K/yr | Dec&nbsp;19 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/w5rawcpw0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w5rawcpw0/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Early Career Mechanical Engineering- Summer 2027 | Lawrenceville, NJ | \$73K to \$98K/yr | Dec&nbsp;19 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/w5rav2ugl/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w5rav2ugl/?utm_source=github&utm_medium=list&utm_campaign=internships) |
