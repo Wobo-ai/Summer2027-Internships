@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,163 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 20, 2026, 2:56 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,162 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 20, 2026, 2:56 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (249) · [AI and ML](#ai-and-ml-internships) (199) · [Data](#data-internships) (138) · [Security](#security-internships) (42) · [Product and design](#product-and-design-internships) (78) · [Hardware](#hardware-internships) (348) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (109) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (249) · [AI and ML](#ai-and-ml-internships) (199) · [Data](#data-internships) (138) · [Security](#security-internships) (42) · [Product and design](#product-and-design-internships) (78) · [Hardware](#hardware-internships) (347) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (109) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -1101,7 +1101,6 @@
 | ↳ | Summer '27 Intern - Electrical Engineering | San Francisco, CA |  | Nov&nbsp;6 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/vehdkh7jp/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vehdkh7jp/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **TYLin** | Mechanical Engineering Intern, Baggage Handling Systems | Irving, TX | \$23 to \$28/hr | Nov&nbsp;5 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/qamzlix5k/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/qamzlix5k/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Toyota Research Institute** | Robotics Intern, Mechanical Engineering | Cambridge, MA (hybrid) | \$40 to \$58/hr | Nov&nbsp;5 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/pv3lpxy7c/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/pv3lpxy7c/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Metalenz** | Optical Metrology Intern Summer 2027 🎓 | Boston, MA | \$6K to \$9K/mo | Nov&nbsp;5 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/pu48mt6fu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/pu48mt6fu/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
