@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,123 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 21, 2026, 2:18 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,121 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 21, 2026, 2:18 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (237) · [AI and ML](#ai-and-ml-internships) (192) · [Data](#data-internships) (131) · [Security](#security-internships) (42) · [Product and design](#product-and-design-internships) (75) · [Hardware](#hardware-internships) (343) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (103) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (237) · [AI and ML](#ai-and-ml-internships) (190) · [Data](#data-internships) (131) · [Security](#security-internships) (42) · [Product and design](#product-and-design-internships) (75) · [Hardware](#hardware-internships) (343) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (103) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -447,8 +447,6 @@
 | **Apache** | AI Implementation Intern | Houston, TX |  | Nov&nbsp;8 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/qro8xcykb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/qro8xcykb/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Analog Devices** | Machine Learning for Computational Sensing Research Intern 🎓 | Boston, MA | \$22 to \$41/hr | Nov&nbsp;8 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/qqps71vb6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/qqps71vb6/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Zoox** | AI Workflows & Safety Decision Making Intern \[2027\] 🎓 | Foster City, CA (hybrid) | \$6K to \$10K/mo | Nov&nbsp;6 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/q7u15yxeh/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/q7u15yxeh/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Waymo** | 2027 Summer Intern, PhD, Machine Learning - Generative World Models & Controllable Simulation 🎓 | Mountain View, CA (hybrid) | \$85/hr | Nov&nbsp;6 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/q83sh37cw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/q83sh37cw/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| ↳ | 2027 Summer Intern, Machine Learning, MS/PhD, Simulation Realism (World Model) 🎓 | Mountain View, CA (hybrid) | \$70/hr | Nov&nbsp;6 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/q83sfqd1r/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/q83sfqd1r/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
