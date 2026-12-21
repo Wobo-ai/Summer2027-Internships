@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,141 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 20, 2026, 2:56 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,139 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 20, 2026, 2:56 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (241) · [AI and ML](#ai-and-ml-internships) (195) · [Data](#data-internships) (135) · [Security](#security-internships) (42) · [Product and design](#product-and-design-internships) (76) · [Hardware](#hardware-internships) (345) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (107) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (241) · [AI and ML](#ai-and-ml-internships) (195) · [Data](#data-internships) (134) · [Security](#security-internships) (42) · [Product and design](#product-and-design-internships) (75) · [Hardware](#hardware-internships) (345) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (107) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -597,7 +597,6 @@
 | **Enova International** | Analytics Internship Summer 2027 (Hybrid) | Chicago, IL (hybrid) | \$33 to \$35/hr | Nov&nbsp;9 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/qxvii9aqx/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/qxvii9aqx/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Zoox** | Data Science Intern \[Summer 2027\] | Foster City, CA (hybrid) | \$7K to \$10K/mo | Nov&nbsp;6 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/q7u1656i7/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/q7u1656i7/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Tenet Healthcare Corporation** | Data Engineer Intern – Summer 2027 – Onsite in Dallas, TX | Dallas, TX |  | Nov&nbsp;6 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/px9mrcut3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/px9mrcut3/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Match Group** | Data Scientist Intern | San Francisco, CA (hybrid) |  | Nov&nbsp;5 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/q7tuuqhwq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/q7tuuqhwq/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
@@ -729,7 +728,6 @@
 | **Bask Health** | Product Management Intern | United States |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r34pbfo1l/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r34pbfo1l/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **NVIDIA** | Product Management Space Compute MBA Intern - Summer 2027 | Santa Clara, CA | \$38 to \$94/hr | Nov&nbsp;8 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/qsodf4p1g/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/qsodf4p1g/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Badger Meter** | Product Management Intern | Milwaukee, WI |  | Nov&nbsp;8 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/qraw0thzm/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/qraw0thzm/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Match Group** | User Experience Research Intern | Los Angeles, CA (hybrid) |  | Nov&nbsp;5 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/q7tv1u9p9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/q7tv1u9p9/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
