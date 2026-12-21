@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,139 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 20, 2026, 2:56 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,138 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 21, 2026, 12:53 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (241) · [AI and ML](#ai-and-ml-internships) (195) · [Data](#data-internships) (134) · [Security](#security-internships) (42) · [Product and design](#product-and-design-internships) (75) · [Hardware](#hardware-internships) (345) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (107) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (241) · [AI and ML](#ai-and-ml-internships) (195) · [Data](#data-internships) (134) · [Security](#security-internships) (42) · [Product and design](#product-and-design-internships) (75) · [Hardware](#hardware-internships) (345) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (106) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -1105,7 +1105,6 @@
 | **Nokia** | Photonic Test Coop | New York City, NY |  | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/vfbhxqvqv/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vfbhxqvqv/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Ralliant** | Firmware Engineering Co-Op (Fall 2027) | Solon, OH |  | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/vf890tmbt/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vf890tmbt/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Dauch Corporation** | Kettering Controls Engineering Co-Op | Auburn Hills, MI |  | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/vitgd0reg/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vitgd0reg/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Trimble** | Mechanical Engineering Co-Op | Dayton, OH | \$21 to \$27/hr | Dec&nbsp;13 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/veg4wapy3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/veg4wapy3/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Ingredion** | Process Engineering Co-Op (Controls) | Bedford Park, IL | \$22 to \$34/hr | Dec&nbsp;13 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/vitku0ho3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vitku0ho3/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **BorgWarner** | Manufacturing Engineering Co-op | Ithaca, NY | \$17 to \$25/hr | Dec&nbsp;13 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/visqydzz0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/visqydzz0/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Hologic** | Electrical Engineering Co-op | Marlborough, MA | \$26 to \$28/hr | Dec&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/uyms5ifk9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uyms5ifk9/?utm_source=github&utm_medium=list&utm_campaign=internships) |
