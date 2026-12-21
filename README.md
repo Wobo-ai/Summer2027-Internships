@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,145 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 20, 2026, 2:56 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,141 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 20, 2026, 2:56 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (244) · [AI and ML](#ai-and-ml-internships) (196) · [Data](#data-internships) (135) · [Security](#security-internships) (42) · [Product and design](#product-and-design-internships) (76) · [Hardware](#hardware-internships) (345) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (107) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (241) · [AI and ML](#ai-and-ml-internships) (195) · [Data](#data-internships) (135) · [Security](#security-internships) (42) · [Product and design](#product-and-design-internships) (76) · [Hardware](#hardware-internships) (345) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (107) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -254,9 +254,6 @@
 | **Varda Space Industries** | Site Reliability Internship - Summer 2027 | El Segundo, CA | \$33/hr | Nov&nbsp;6 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/q832zh6uk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/q832zh6uk/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Shield** | 2027 Summer Intern - Hardware Test, Software Engineering #6342 | Seattle, WA |  | Nov&nbsp;6 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/tsr7r74vt/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tsr7r74vt/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Waymo** | 2027 Summer Intern, MS/PhD, Software Engineer, Multiverse 🎓 | San Francisco, CA (hybrid) | \$70/hr | Nov&nbsp;6 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/q83sguwag/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/q83sguwag/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Match Group** | Backend Engineer Intern | Palo Alto, CA (hybrid) |  | Nov&nbsp;5 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/q7tuscq5d/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/q7tuscq5d/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| ↳ | Android Engineer Intern | Los Angeles, CA (hybrid) |  | Nov&nbsp;5 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/q7tur7r00/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/q7tur7r00/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| ↳ | iOS Engineer Intern | Los Angeles, CA (hybrid) |  | Nov&nbsp;5 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/q7tuv2k5a/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/q7tuv2k5a/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
@@ -459,7 +456,6 @@
 | ↳ | 2027 Summer Intern, Machine Learning, MS/PhD, Simulation Realism (World Model) 🎓 | Mountain View, CA (hybrid) | \$70/hr | Nov&nbsp;6 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/q83sfqd1r/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/q83sfqd1r/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Duolingo University Recruitment** | AI Research Intern (PhD) 🎓 | New York City, NY (hybrid) | \$67 to \$69/hr | Nov&nbsp;6 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/q8b5gygbd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/q8b5gygbd/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Niural** | AI Product Operator Intern | New York City, NY | \$20 to \$25/hr | Nov&nbsp;6 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s4t2qc1jt/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s4t2qc1jt/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Match Group** | Machine Learning Engineer Intern | Palo Alto, CA (hybrid) |  | Nov&nbsp;5 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/q7tuw0j8d/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/q7tuw0j8d/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
