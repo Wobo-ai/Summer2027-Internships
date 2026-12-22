@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,109 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 22, 2026, 4:37 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,111 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 22, 2026, 4:37 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (237) · [AI and ML](#ai-and-ml-internships) (192) · [Data](#data-internships) (128) · [Security](#security-internships) (41) · [Product and design](#product-and-design-internships) (73) · [Hardware](#hardware-internships) (338) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (100) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (237) · [AI and ML](#ai-and-ml-internships) (192) · [Data](#data-internships) (129) · [Security](#security-internships) (41) · [Product and design](#product-and-design-internships) (74) · [Hardware](#hardware-internships) (338) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (100) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -456,6 +456,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Port Authority of NY & NJ** | Summer Intern, Business & Data Analytics | New York City, NY (hybrid) | \$18 to \$30/hr | Dec&nbsp;22 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/wlw1xy124/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wlw1xy124/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Henry Ford Health** | 2027 Summer College Intern Data Analytics (Hybrid in Troy, MI) - Health Alliance Plan | Troy, MI (hybrid) |  | Dec&nbsp;21 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/wj7u3nin4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wj7u3nin4/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Insulet Corporation** | Intern, Product Analytics: June-August 2027 (Hybrid) | MA (remote) | \$25 to \$34/hr | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/wk9vy35ig/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wk9vy35ig/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **GDIT** | GDIT Summer Internship Program – Summer 2027 Data Analytics Associate Internship | Falls Church, VA (hybrid) | \$23 to \$27/hr | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/wk42dq5n7/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wk42dq5n7/?utm_source=github&utm_medium=list&utm_campaign=internships) |
@@ -639,6 +640,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Santander** | 2027 Digital Product Management Summer Intern | Boston, MA |  | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/wlvih3ghl/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wlvih3ghl/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **CORSAIR** | UI Visual Designer Intern | Milpitas, CA | \$30/hr | Dec&nbsp;19 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/w46oy9un4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w46oy9un4/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **OpusClip** | Product Manager Intern | Mountain View, CA |  | Dec&nbsp;18 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/w2qgun0m2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w2qgun0m2/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Rubrik** | Product Management Intern (Identity Resilience), Summer 2027 | Palo Alto, CA | \$60 to \$67/hr | Dec&nbsp;18 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/w6pskbjts/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w6pskbjts/?utm_source=github&utm_medium=list&utm_campaign=internships) |
