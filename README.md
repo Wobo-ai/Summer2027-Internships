@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,117 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 21, 2026, 2:18 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,112 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 21, 2026, 2:18 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (236) · [AI and ML](#ai-and-ml-internships) (189) · [Data](#data-internships) (130) · [Security](#security-internships) (42) · [Product and design](#product-and-design-internships) (75) · [Hardware](#hardware-internships) (343) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (102) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (236) · [AI and ML](#ai-and-ml-internships) (189) · [Data](#data-internships) (130) · [Security](#security-internships) (42) · [Product and design](#product-and-design-internships) (75) · [Hardware](#hardware-internships) (341) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (99) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -1061,8 +1061,6 @@
 | **Marathon Petroleum Corporation** | Electrical Engineer I - Midstream Natural Gas & NGL Services (Intern to Full-Time Conversion) | Canonsburg, PA |  | Nov&nbsp;8 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/qzy80x2p7/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/qzy80x2p7/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Dematic** | Controls Engineering Intern - Summer 2027 | Grand Rapids, MI (hybrid) | \$20 to \$33/hr | Nov&nbsp;8 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/qzzw7sd6h/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/qzzw7sd6h/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **ABB** | Mechanical Engineering Co-op- Summer 2027 | NC (hybrid) | \$20 to \$34/hr | Nov&nbsp;8 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/sckzo4q2c/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sckzo4q2c/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **moss robotics** | Summer '27 Intern - Mechanical Engineering | San Francisco, CA |  | Nov&nbsp;6 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/vehdlwsvl/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vehdlwsvl/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| ↳ | Summer '27 Intern - Electrical Engineering | San Francisco, CA |  | Nov&nbsp;6 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/vehdkh7jp/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vehdkh7jp/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
@@ -1169,9 +1167,6 @@
 | **Lila Sciences** | Co-Op, IT/OT Security Analyst | Cambridge, MA (hybrid) |  | Nov&nbsp;9 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/qy0q43yag/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/qy0q43yag/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Co-op, Software, Applied AI Platform Engineer | San Francisco, CA |  | Nov&nbsp;9 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/qy0q511ei/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/qy0q511ei/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Fresenius Medical Care** | V&V Systems Engineer Co-op | Lawrence, MA |  | Nov&nbsp;8 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/qwu6qpw0r/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/qwu6qpw0r/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **moss robotics** | Spring '27 Intern - ML / Perception / Robotics | San Francisco, CA |  | Nov&nbsp;6 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/vehdjkfdk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vehdjkfdk/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| ↳ | Spring '27 Intern - Mechanical Engineering | San Francisco, CA |  | Nov&nbsp;6 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/vehdi995d/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vehdi995d/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| ↳ | Spring '27 Intern - Electrical Engineering | San Francisco, CA |  | Nov&nbsp;6 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/vehdh7tof/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vehdh7tof/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
