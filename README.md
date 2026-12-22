@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,119 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 21, 2026, 2:18 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,117 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 21, 2026, 2:18 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (236) · [AI and ML](#ai-and-ml-internships) (190) · [Data](#data-internships) (130) · [Security](#security-internships) (42) · [Product and design](#product-and-design-internships) (75) · [Hardware](#hardware-internships) (343) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (103) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (236) · [AI and ML](#ai-and-ml-internships) (189) · [Data](#data-internships) (130) · [Security](#security-internships) (42) · [Product and design](#product-and-design-internships) (75) · [Hardware](#hardware-internships) (343) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (102) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -445,7 +445,6 @@
 | **Maxinsights** | Machine Learning Engineer Intern - Video Foundation Models & Agentic AI 🎓 | Santa Clara, CA |  | Nov&nbsp;9 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s4ohja781/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s4ohja781/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Apache** | AI Implementation Intern | Houston, TX |  | Nov&nbsp;8 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/qro8xcykb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/qro8xcykb/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Analog Devices** | Machine Learning for Computational Sensing Research Intern 🎓 | Boston, MA | \$22 to \$41/hr | Nov&nbsp;8 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/qqps71vb6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/qqps71vb6/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Zoox** | AI Workflows & Safety Decision Making Intern \[2027\] 🎓 | Foster City, CA (hybrid) | \$6K to \$10K/mo | Nov&nbsp;6 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/q7u15yxeh/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/q7u15yxeh/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
@@ -1173,7 +1172,6 @@
 | **moss robotics** | Spring '27 Intern - ML / Perception / Robotics | San Francisco, CA |  | Nov&nbsp;6 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/vehdjkfdk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vehdjkfdk/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Spring '27 Intern - Mechanical Engineering | San Francisco, CA |  | Nov&nbsp;6 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/vehdi995d/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vehdi995d/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Spring '27 Intern - Electrical Engineering | San Francisco, CA |  | Nov&nbsp;6 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/vehdh7tof/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vehdh7tof/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Applied Materials** | 2027 Spring Process Engineer Co-op - Doctorate (Gloucester, MA) 🎓 | Gloucester, MA | \$47 to \$50/hr | Nov&nbsp;6 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/qgckksgyw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/qgckksgyw/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
