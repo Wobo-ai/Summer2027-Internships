@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,111 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 22, 2026, 5:56 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,113 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 22, 2026, 5:56 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (235) · [AI and ML](#ai-and-ml-internships) (191) · [Data](#data-internships) (132) · [Security](#security-internships) (41) · [Product and design](#product-and-design-internships) (74) · [Hardware](#hardware-internships) (340) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (98) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (236) · [AI and ML](#ai-and-ml-internships) (191) · [Data](#data-internships) (132) · [Security](#security-internships) (41) · [Product and design](#product-and-design-internships) (74) · [Hardware](#hardware-internships) (341) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (98) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -14,6 +14,7 @@
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | **Search Jobs - INL Professional** | Embedded Software Engineering Intern - Summer 2027 | Idaho Falls, ID | \$27 to \$41/hr | Dec&nbsp;22 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/wp7m64ndn/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wp7m64ndn/?utm_source=github&utm_medium=list&utm_campaign=internships) |
+| **Savannah River National Laboratory** | Global Security Software Engineer ASPIRE Undergraduate Intern | Aiken, SC |  | Dec&nbsp;22 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/wmfproj6a/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wmfproj6a/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Slate** | EV Thermal Systems Engineer Intern | The |  | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/wk6rdx8qf/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wk6rdx8qf/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Leidos** | Missile Systems Engineer Intern <kbd>clearance</kbd> | Huntsville, AL | \$60K to \$108K/yr | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/wk95ju4is/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wk95ju4is/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Johnson Controls** | Controls Systems Engineer Intern | New Freedom, PA (hybrid) | \$22 to \$26/hr | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/wiadwobju/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wiadwobju/?utm_source=github&utm_medium=list&utm_campaign=internships) |
@@ -721,6 +722,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **LaBella Associates** | Electrical Engineering Intern | Rochester, NY | \$17 to \$20/hr | Dec&nbsp;22 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/wmjgqhqg3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wmjgqhqg3/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Stantec** | Process Engineering Intern - Buildings (Summer 2027) | Boise, ID +1 |  | Dec&nbsp;22 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/wlm3nn5wn/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wlm3nn5wn/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **WSP** | Mechanical Engineering Intern- Summer 2027 | New York City, NY +1 | \$19 to \$30/hr | Dec&nbsp;22 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/wke2soiwq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wke2soiwq/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **RTX** | Electrical Engineer Intern (Summer 2027)(Onsite) | Cedar Rapids, IA | \$37K to \$82K/yr | Dec&nbsp;21 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/wqvflpkgk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wqvflpkgk/?utm_source=github&utm_medium=list&utm_campaign=internships) |
