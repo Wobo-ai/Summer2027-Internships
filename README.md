@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,109 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 24, 2026, 6:20 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,108 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 24, 2026, 6:20 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (241) · [AI and ML](#ai-and-ml-internships) (184) · [Data](#data-internships) (137) · [Security](#security-internships) (43) · [Product and design](#product-and-design-internships) (74) · [Hardware](#hardware-internships) (332) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (98) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (241) · [AI and ML](#ai-and-ml-internships) (184) · [Data](#data-internships) (137) · [Security](#security-internships) (43) · [Product and design](#product-and-design-internships) (74) · [Hardware](#hardware-internships) (331) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (98) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -1058,7 +1058,6 @@
 | **Pivotal** | Internship, Flight Test Engineer (Summer 2027) | Palo Alto, CA |  | Nov&nbsp;9 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/qt280jp3w/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/qt280jp3w/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Internship, Electrical Engineering (Summer 2027) | Palo Alto, CA |  | Nov&nbsp;9 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/qt27zakwq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/qt27zakwq/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Shield** | Summer 2027 - Mechanical Engineering Intern | Seattle, WA |  | Nov&nbsp;9 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rnhi98dkl/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rnhi98dkl/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| ↳ | June 2027 Co-0p - Electrical Engineering Intern | Dallas, TX |  | Nov&nbsp;9 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rnh4q86yz/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rnh4q86yz/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
