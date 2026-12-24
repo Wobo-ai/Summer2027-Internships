@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,117 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 24, 2026, 3:02 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,116 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 24, 2026, 3:02 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (241) · [AI and ML](#ai-and-ml-internships) (193) · [Data](#data-internships) (139) · [Security](#security-internships) (43) · [Product and design](#product-and-design-internships) (75) · [Hardware](#hardware-internships) (331) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (95) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (240) · [AI and ML](#ai-and-ml-internships) (193) · [Data](#data-internships) (139) · [Security](#security-internships) (43) · [Product and design](#product-and-design-internships) (75) · [Hardware](#hardware-internships) (331) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (95) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -253,7 +253,6 @@
 | **GlobalFoundries** | Systems Engineering Intern (Summer 2027) | Richardson, TX | \$20 to \$40/hr | Nov&nbsp;9 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r0si1k39i/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r0si1k39i/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Entegris** | Solutions Engineering Intern | Billerica, MA | \$20 to \$30/hr | Nov&nbsp;9 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r0mn8c4us/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r0mn8c4us/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Pivotal** | Internship, Software Engineering (Summer 2027) | Palo Alto, CA |  | Nov&nbsp;9 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/qt2831ag1/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/qt2831ag1/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Illumio** | Engineering Intern, SRE | Sunnyvale, CA |  | Nov&nbsp;9 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r0sezf9ns/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r0sezf9ns/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
