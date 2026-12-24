@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,109 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 24, 2026, 5:03 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,110 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 24, 2026, 6:20 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (241) · [AI and ML](#ai-and-ml-internships) (184) · [Data](#data-internships) (138) · [Security](#security-internships) (42) · [Product and design](#product-and-design-internships) (74) · [Hardware](#hardware-internships) (332) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (98) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (241) · [AI and ML](#ai-and-ml-internships) (184) · [Data](#data-internships) (138) · [Security](#security-internships) (43) · [Product and design](#product-and-design-internships) (74) · [Hardware](#hardware-internships) (332) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (98) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -598,6 +598,7 @@
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | **Wavestone** | Internship Summer 2027 - Undergraduate Level (Cybersecurity) | Pittsburgh, PA (hybrid) |  | Dec&nbsp;23 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/wts4eyy75/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wts4eyy75/?utm_source=github&utm_medium=list&utm_campaign=internships) |
+| **Advance Auto Parts** | Cybersecurity Intern | Raleigh, NC |  | Dec&nbsp;22 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/wzi7ygl2t/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wzi7ygl2t/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **T-Mobile** | Summer 2027 CyberSecurity Engineer Internship | Atlanta, GA | \$27 to \$50/hr | Dec&nbsp;21 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/wr8qfzqbp/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wr8qfzqbp/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Faith Technologies, Inc.** | Cybersecurity Internship -Summer 2027 | Menasha, WI (hybrid) |  | Dec&nbsp;21 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/wr8hjo3yc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wr8hjo3yc/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **RTX** | Cyber / Electromagnetic Warfare Research Engineer – Summer 2027 Graduate Intern (Onsite) 🎓 | Cambridge, MA | \$42K to \$88K/yr | Dec&nbsp;19 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/wk46eeouh/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wk46eeouh/?utm_source=github&utm_medium=list&utm_campaign=internships) |
