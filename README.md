@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,116 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 24, 2026, 3:02 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,112 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 24, 2026, 3:02 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (240) · [AI and ML](#ai-and-ml-internships) (193) · [Data](#data-internships) (139) · [Security](#security-internships) (43) · [Product and design](#product-and-design-internships) (75) · [Hardware](#hardware-internships) (331) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (95) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (239) · [AI and ML](#ai-and-ml-internships) (192) · [Data](#data-internships) (139) · [Security](#security-internships) (43) · [Product and design](#product-and-design-internships) (75) · [Hardware](#hardware-internships) (329) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (95) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -252,7 +252,6 @@
 | **REGENT** | Mission Software Engineering Intern (Summer) 🎓 | North Kingstown, RI |  | Nov&nbsp;9 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r0sgv2ma0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r0sgv2ma0/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **GlobalFoundries** | Systems Engineering Intern (Summer 2027) | Richardson, TX | \$20 to \$40/hr | Nov&nbsp;9 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r0si1k39i/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r0si1k39i/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Entegris** | Solutions Engineering Intern | Billerica, MA | \$20 to \$30/hr | Nov&nbsp;9 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r0mn8c4us/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r0mn8c4us/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Pivotal** | Internship, Software Engineering (Summer 2027) | Palo Alto, CA |  | Nov&nbsp;9 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/qt2831ag1/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/qt2831ag1/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
@@ -452,7 +451,6 @@
 | **Parspec** | Product Management Intern, Agentic AI | San Mateo, CA (hybrid) |  | Nov&nbsp;10 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r1ta4vh3m/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r1ta4vh3m/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Addepar** | AI Engineering Intern - Summer 2027 | New York City, NY | \$54/hr | Nov&nbsp;10 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r6vaz6ja1/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r6vaz6ja1/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Salesforce** | Summer 2027 Intern - AI Research Incubator 🎓 | Palo Alto, CA | \$54 to \$70/hr | Nov&nbsp;9 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r52zjiguv/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r52zjiguv/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Epic Games** | AI Programmer Intern | Cary, NC |  | Nov&nbsp;9 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s41c5slby/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s41c5slby/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
@@ -1067,8 +1065,6 @@
 | **Penn State University** | RF/Sensor Engineering Intern <kbd>clearance</kbd> | University Park, PA |  | Nov&nbsp;9 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r0z4lq24x/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r0z4lq24x/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Entegris** | Mechanical Engineering Intern | Billerica, MA | \$20 to \$30/hr | Nov&nbsp;9 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r0mn41877/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r0mn41877/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Manufacturing Engineer Intern | Bedford, MA | \$20 to \$30/hr | Nov&nbsp;9 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r0mn3uykr/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r0mn3uykr/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Pivotal** | Internship, Flight Test Engineer (Summer 2027) | Palo Alto, CA |  | Nov&nbsp;9 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/qt280jp3w/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/qt280jp3w/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| ↳ | Internship, Electrical Engineering (Summer 2027) | Palo Alto, CA |  | Nov&nbsp;9 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/qt27zakwq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/qt27zakwq/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
