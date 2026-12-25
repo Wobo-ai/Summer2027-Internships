@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,084 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 25, 2026, 1:20 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,083 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 25, 2026, 1:20 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (229) · [AI and ML](#ai-and-ml-internships) (187) · [Data](#data-internships) (138) · [Security](#security-internships) (44) · [Product and design](#product-and-design-internships) (74) · [Hardware](#hardware-internships) (321) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (91) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (229) · [AI and ML](#ai-and-ml-internships) (187) · [Data](#data-internships) (138) · [Security](#security-internships) (44) · [Product and design](#product-and-design-internships) (74) · [Hardware](#hardware-internships) (321) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (90) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -1138,7 +1138,6 @@
 | **Graco** | Manufacturing Engineering (Operational Technology) Co-op (January - August 2027) | Rogers, MN | \$21 to \$28/hr | Nov&nbsp;10 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s3gys7289/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s3gys7289/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Entrust** | Electrical Engineer Co-op | Shakopee, MN | \$25/hr | Nov&nbsp;10 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r944n3xho/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r944n3xho/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Bose** | Agentic AI Engineering Co-op – Active Noise Cancellation \| Fall 2027 🎓 | Hybrid | \$40 to \$51/hr | Nov&nbsp;10 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rcy6afgzw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rcy6afgzw/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **SharkNinja** | Spring 2027: Product Test Engineering Co-op (January through June) | Needham, MA | \$28 to \$34/hr | Nov&nbsp;10 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r5p0diswy/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r5p0diswy/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
