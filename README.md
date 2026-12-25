@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,091 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 25, 2026, 2:54 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,091 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 25, 2026, 3:50 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (232) · [AI and ML](#ai-and-ml-internships) (189) · [Data](#data-internships) (138) · [Security](#security-internships) (43) · [Product and design](#product-and-design-internships) (75) · [Hardware](#hardware-internships) (322) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (92) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (232) · [AI and ML](#ai-and-ml-internships) (189) · [Data](#data-internships) (138) · [Security](#security-internships) (44) · [Product and design](#product-and-design-internships) (75) · [Hardware](#hardware-internships) (321) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (92) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -593,6 +593,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Fannie Mae** | Enterprise - Cybersecurity Program - Intern | Reston, VA | \$42/hr | Dec&nbsp;23 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/x4nxe0osy/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/x4nxe0osy/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Wavestone** | Internship Summer 2027 - Undergraduate Level (Cybersecurity) | Pittsburgh, PA (hybrid) |  | Dec&nbsp;23 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/wts4eyy75/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wts4eyy75/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Advance Auto Parts** | Cybersecurity Intern | Raleigh, NC |  | Dec&nbsp;22 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/wzi7ygl2t/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wzi7ygl2t/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **T-Mobile** | Summer 2027 CyberSecurity Engineer Internship | Atlanta, GA | \$27 to \$50/hr | Dec&nbsp;21 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/wr8qfzqbp/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wr8qfzqbp/?utm_source=github&utm_medium=list&utm_campaign=internships) |
@@ -921,7 +922,6 @@
 | **SharkNinja** | Summer 2027: Firmware Engineering Intern, Advanced Development (May to August) | Needham, MA | \$27 to \$34/hr | Nov&nbsp;23 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/spk985xpr/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/spk985xpr/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **SEL** | Power Engineer Intern 🎓 | Pullman, WA | \$24 to \$33/hr | Nov&nbsp;23 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/swzxqn9kt/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/swzxqn9kt/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Penn State University** | Electrical Engineering Designer Intern <kbd>clearance</kbd> | State College, PA |  | Nov&nbsp;23 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/srne0qy1w/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/srne0qy1w/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Bloom Energy** | Electrical Engineering Intern | San Jose, CA | \$36 to \$50/hr | Nov&nbsp;23 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/swqd1efue/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/swqd1efue/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Senior plc** | Manufacturing Engineering Intern | Burbank, CA | \$25/hr | Nov&nbsp;23 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/sprdya9tf/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sprdya9tf/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Castelion Corporation** | Intern, Electrical Integration <kbd>clearance</kbd> | Torrance, CA |  | Nov&nbsp;23 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/sq3q4vw9h/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sq3q4vw9h/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Senra Systems** | Emerging Talent - Manufacturing Engineering Intern Summer 2027 | Redondo Beach, CA | \$30/hr | Nov&nbsp;23 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/sq5tysi9y/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sq5tysi9y/?utm_source=github&utm_medium=list&utm_campaign=internships) |
