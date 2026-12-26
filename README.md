@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**951 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 26, 2026, 2:50 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**948 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 26, 2026, 3:28 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (211) · [AI and ML](#ai-and-ml-internships) (176) · [Data](#data-internships) (124) · [Security](#security-internships) (38) · [Product and design](#product-and-design-internships) (65) · [Hardware](#hardware-internships) (256) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (81) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (211) · [AI and ML](#ai-and-ml-internships) (175) · [Data](#data-internships) (124) · [Security](#security-internships) (37) · [Product and design](#product-and-design-internships) (65) · [Hardware](#hardware-internships) (256) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (80) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -406,7 +406,6 @@
 | ↳ | SAP iXp Intern - Agentic AI Research PhD Associate 🎓 | Palo Alto, CA |  | Nov&nbsp;12 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rewkocpjw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rewkocpjw/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **InsCipher** | AI Product Intern | Pleasant Grove, UT | \$20/hr | Nov&nbsp;12 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/ravh7v6vv/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ravh7v6vv/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Samsung Semiconductor** | Intern, AI System Architecture Research Scientist 🎓 | San Jose, CA | \$28 to \$68/hr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rc09ddsw0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rc09ddsw0/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **EP Wealth Advisors** | Data AI Engineering Intern | Torrance, CA | \$25/hr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/scsfw27hn/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/scsfw27hn/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
@@ -582,7 +581,6 @@
 | **Amentum** | DoD SkillBridge Internship - Cybersecurity Software and Systems Engineer | Houston, TX |  | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rx6g4565d/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rx6g4565d/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **State Street** | Cyber Security Operations Center Analyst, Full-time Internship (Jan - June 2027) | Quincy, MA |  | Nov&nbsp;12 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rf1097761/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rf1097761/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Origin Bank** | Cybersecurity Intern | Ruston, LA |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rf50ur5kt/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rf50ur5kt/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **EP Wealth Advisors** | Cybersecurity Intern | Torrance, CA | \$25/hr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/scsfv5lu3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/scsfv5lu3/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
@@ -973,7 +971,6 @@
 | **Acorn Product Development** | Mechanical Engineer Co-Op - Waltham, MA | Waltham, MA |  | Dec&nbsp;5 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/u3pxtx1mi/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u3pxtx1mi/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Bosch** | Manufacturing Engineering / Operations Co-op - Spring 2027 | Pineville, NC |  | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/u23b6ezgq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u23b6ezgq/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Honeywell** | Data Science Engineer (PhD Coop) | Atlanta, GA |  | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/u1iow4tyt/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u1iow4tyt/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| ↳ | Full Stack Data Engineer (Masters Coop) | Atlanta, GA |  | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/u1iov4td2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u1iov4td2/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Merck & Co., Inc.** | 2027 Future Talent Program - Data, AI, and Genome Sciences, Cellular model systems, Wet lab-based - Co-op | Cambridge, MA | \$40K to \$111K/yr | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/u3a72zyl3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u3a72zyl3/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | 2027 Future Talent Program - Data, AI, and Genome Sciences Single cell sequencing, Wet lab-based - Co-op | Cambridge, MA | \$40K to \$111K/yr | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/u3a6xaegr/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u3a6xaegr/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Complex NTWRK** | Social Media Analytics Intern (College Credit: Spring 2027) | New York City, NY |  | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/tzg278kxl/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tzg278kxl/?utm_source=github&utm_medium=list&utm_campaign=internships) |
