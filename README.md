@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**948 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 26, 2026, 3:28 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**948 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 26, 2026, 4:05 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (211) · [AI and ML](#ai-and-ml-internships) (175) · [Data](#data-internships) (124) · [Security](#security-internships) (37) · [Product and design](#product-and-design-internships) (65) · [Hardware](#hardware-internships) (256) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (80) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (210) · [AI and ML](#ai-and-ml-internships) (175) · [Data](#data-internships) (124) · [Security](#security-internships) (37) · [Product and design](#product-and-design-internships) (65) · [Hardware](#hardware-internships) (257) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (80) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -223,7 +223,6 @@
 | **Northrop Grumman** | 2027 Systems Engineering Intern - Graduate Level - Plymouth MN 🎓 <kbd>clearance</kbd> | Plymouth, MN | \$36 to \$45/hr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/re7ahqaqa/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/re7ahqaqa/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | SkillBridge Internship Program is seeking our exceptional enlisted-military talent to join us as a Systems Engineer - 2 <kbd>clearance</kbd> | Huntsville, AL | \$79K to \$119K/yr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/re79xd7i9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/re79xd7i9/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Motorola Solutions** | North America (NA) Systems Engineering Operations Internship - 2027 | Chicago, IL (hybrid) |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/re6ei5a7f/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/re6ei5a7f/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Minitab** | Software Quality Engineer Intern | State College, PA |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rc09gwfcd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rc09gwfcd/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
@@ -660,6 +659,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Astera Labs Early Career - North America 2027** | Product Applications Engineer Intern (Custom Silicon) 🎓 | San Jose, CA |  | Dec&nbsp;25 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/xczhv0s8y/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xczhv0s8y/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Invenergy** | Intern, Electrical Engineering (Thermal) | Chicago, IL | \$22 to \$27/hr | Dec&nbsp;24 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/x8s36qgal/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/x8s36qgal/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **WSP** | Mechanical Engineering Intern - Summer 2027 | Milwaukee, WI +2 | \$23 to \$30/hr | Dec&nbsp;24 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/wzkv2qflm/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wzkv2qflm/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Evolv Technologies Inc** | Electrical Engineering Intern (Summer 27') | Waltham, MA (hybrid) | \$20 to \$27/hr | Dec&nbsp;24 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/wy2x81ab0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wy2x81ab0/?utm_source=github&utm_medium=list&utm_campaign=internships) |
