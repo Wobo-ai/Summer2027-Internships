@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**1,057 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 26, 2026, 12:51 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**1,049 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 26, 2026, 1:49 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (223) · [AI and ML](#ai-and-ml-internships) (185) · [Data](#data-internships) (135) · [Security](#security-internships) (40) · [Product and design](#product-and-design-internships) (73) · [Hardware](#hardware-internships) (315) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (86) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (221) · [AI and ML](#ai-and-ml-internships) (185) · [Data](#data-internships) (133) · [Security](#security-internships) (39) · [Product and design](#product-and-design-internships) (73) · [Hardware](#hardware-internships) (312) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (86) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -234,8 +234,6 @@
 | **Kestra** | Summer Internship, Advisor Platform Engineering | Austin, TX |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r3wqo2wvt/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r3wqo2wvt/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Ford** | Software & Embedded Engineering (Talent Pipeline) - Early Career Program, Advanced EV | Palo Alto, CA |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r376azj6x/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r376azj6x/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Ricoh** | SW Engineer – Microservice Developer Intern | Boulder, CO (hybrid) |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r2oyi1igl/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r2oyi1igl/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Hearst Health** | Software Engineering Intern | Indianapolis, IN |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r2dpyw7ui/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r2dpyw7ui/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Harmonic Inc** | Software Engineer – Intern | San Jose, CA (hybrid) | \$30 to \$35/hr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r2bfb1uu7/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r2bfb1uu7/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
@@ -568,8 +566,6 @@
 | ↳ | Summer Associate (Business Intelligence & Data Analytics) | Pensacola, FL (hybrid) |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r31rz02gd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r31rz02gd/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Summer Associate Internship (Associate Business Intelligence Analyst) | Vienna, VA (hybrid) |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r31ruxgdh/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r31ruxgdh/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Mountaire** | Agri-Business - Analytics Intern | Millsboro, DE |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r2qjugzvw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r2qjugzvw/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **AWG** | Business Analytics Intern | Kansas City, KS | \$21/hr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r2j38sgdq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r2j38sgdq/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Blue Cross Blue Shield of Michigan** | 2027 Summer Intern - Service Analytics & Insights | Detroit, MI (hybrid) |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r2bbnpnrc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r2bbnpnrc/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
@@ -616,7 +612,6 @@
 | **EP Wealth Advisors** | Cybersecurity Intern | Torrance, CA | \$25/hr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/scsfv5lu3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/scsfv5lu3/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Interactive Brokers Group** | Cybersecurity Internship 2027 | Greenwich, CT |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r5sugth3s/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r5sugth3s/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Zachry Group** | Cyber Security Specialist I - Intern | Stonington, CT |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r5qsj2gfs/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r5qsj2gfs/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **GM Financial** | Intern - Cybersecurity | Arlington, TX (hybrid) |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r2bu7v7sf/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r2bu7v7sf/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
@@ -745,7 +740,7 @@
 | **MillerKnoll** | Manufacturing Engineer Intern (Summer 2027) | East Greenville, PA | \$22/hr | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/w1zzuj2c8/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w1zzuj2c8/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **FormFactor** | Semiconductor Engineering Intern | Farmers Branch, TX |  | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/w6jmr6vp5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w6jmr6vp5/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Barr** | Internship – Mechanical Engineer (Hybrid) | Salt Lake City, UT (hybrid) +1 | \$23 to \$30/hr | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/w6lizzucu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w6lizzucu/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **ASML** | Internship - Mechanical Engineer | Wilton, CT +1 | \$18 to \$48/hr | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/w6mburslk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w6mburslk/?utm_source=github&utm_medium=list&utm_campaign=internships) |
+| **ASML** | Internship - Mechanical Engineer | Wilton, CT | \$18 to \$48/hr | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/w6mburslk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w6mburslk/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Internship - Process Engineer (Metrology, Inspection, and QC) | Wilton, CT | \$18 to \$48/hr | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/w6mbgfxyu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w6mbgfxyu/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Allegion** | Summer Intern -- Product Assurance Test Engineer | Farmington, CT | \$25 to \$26/hr | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/w2jopfn0u/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w2jopfn0u/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Vertiv** | Test Engineering Intern (Summer 2027) | Huntsville, AL |  | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/vvsuj99z6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vvsuj99z6/?utm_source=github&utm_medium=list&utm_campaign=internships) |
@@ -1016,9 +1011,6 @@
 | **Michael Baker International** | Mechanical Engineering Intern | Salt Lake City, UT (hybrid) | \$20 to \$25/hr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r2suats69/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r2suats69/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Ricoh** | Robotics Engineer Intern | Boulder, CO (hybrid) |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r2oxfk9jw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r2oxfk9jw/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Carboline** | Process Engineering Intern (GB) - Summer 2027 | Green Bay, WI |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r2nkb9x0g/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r2nkb9x0g/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **McDermott** | Intern (Electrical) | Houston, TX |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r22mzewwh/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r22mzewwh/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **SRC, Inc** | Test Engineering (Intern - Summer 2027) | Syracuse, NY | \$22 to \$26/hr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r1tceijzb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r1tceijzb/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| ↳ | Manufacturing Engineering (Intern - Summer 2027) | Syracuse, NY | \$22 to \$26/hr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r1tcdhme1/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r1tcdhme1/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
