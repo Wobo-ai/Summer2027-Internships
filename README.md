@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**972 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 26, 2026, 3:10 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**971 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 26, 2026, 3:10 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (217) · [AI and ML](#ai-and-ml-internships) (180) · [Data](#data-internships) (124) · [Security](#security-internships) (38) · [Product and design](#product-and-design-internships) (66) · [Hardware](#hardware-internships) (264) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (83) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (217) · [AI and ML](#ai-and-ml-internships) (180) · [Data](#data-internships) (124) · [Security](#security-internships) (38) · [Product and design](#product-and-design-internships) (66) · [Hardware](#hardware-internships) (263) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (83) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -936,7 +936,6 @@
 | ↳ | Embedded Engineer - Summer 2027 Intern (US Person Required) | United States | \$24 to \$45/hr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r8i00chr9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r8i00chr9/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Electrical Engineering - Summer 2027 Intern | United States | \$24 to \$45/hr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r8hzt23jx/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r8hzt23jx/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Electrical Engineering - Summer 2027 Intern (US Person Required) | United States | \$24 to \$45/hr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r8hzsnqmo/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r8hzsnqmo/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Arcadis** | Electrical Engineer Intern | Phoenix, AZ (hybrid) | \$22 to \$34/hr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/r81y32nzq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r81y32nzq/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
