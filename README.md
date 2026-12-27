@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**932 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 27, 2026, 1:50 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**928 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 27, 2026, 2:51 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (206) · [AI and ML](#ai-and-ml-internships) (173) · [Data](#data-internships) (123) · [Security](#security-internships) (36) · [Product and design](#product-and-design-internships) (63) · [Hardware](#hardware-internships) (253) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (78) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (202) · [AI and ML](#ai-and-ml-internships) (173) · [Data](#data-internships) (123) · [Security](#security-internships) (36) · [Product and design](#product-and-design-internships) (63) · [Hardware](#hardware-internships) (253) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (78) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -215,10 +215,6 @@
 | **Vital Lyfe** | Software Engineering Internship - Summer 2027 | Los Angeles, CA |  | Nov&nbsp;12 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s4nqibic4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s4nqibic4/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Shield** | 2027 Summer Intern - Solution Systems Engineer (6537, 6540, 6541) | San Diego, CA |  | Nov&nbsp;12 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rnh0ums0f/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rnh0ums0f/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Summer 2027 - Software Engineer Intern | San Diego, CA |  | Nov&nbsp;12 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rnhia3kuj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rnhia3kuj/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Vertiv** | Software Engineering Intern (Graduate) (Summer 2027) 🎓 | Huntsville, AL |  | Nov&nbsp;12 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rbklf0lc1/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rbklf0lc1/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Bask Health** | Software Engineering Intern | Remote (US) |  | Nov&nbsp;12 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rb9jju3js/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rb9jju3js/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| ↳ | Frontend Engineering Intern | Remote (US) |  | Nov&nbsp;12 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rb9iqux0b/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rb9iqux0b/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| ↳ | Backend Engineering Intern | Remote (US) |  | Nov&nbsp;12 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rb9ic8a75/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rb9ic8a75/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
