@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**918 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 27, 2026, 3:33 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**916 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 27, 2026, 3:33 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (199) · [AI and ML](#ai-and-ml-internships) (171) · [Data](#data-internships) (121) · [Security](#security-internships) (35) · [Product and design](#product-and-design-internships) (63) · [Hardware](#hardware-internships) (251) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (78) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (198) · [AI and ML](#ai-and-ml-internships) (171) · [Data](#data-internships) (121) · [Security](#security-internships) (35) · [Product and design](#product-and-design-internships) (63) · [Hardware](#hardware-internships) (250) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (78) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -211,7 +211,6 @@
 | **Atalanta** | Software Engineer Intern | Washington, DC | \$100K to \$150K/yr | Nov&nbsp;13 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s521tm0y5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s521tm0y5/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Reliable Robotics Corporation** | Flight Software Engineer Intern (Summer 2027) | Mountain View, CA |  | Nov&nbsp;13 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s5zpt26pp/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s5zpt26pp/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **GE Aerospace** | Digital Systems Engineering Intern - Bohemia, NY - Summer 2027 | Bohemia, NY | from \$24/hr | Nov&nbsp;12 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rgwlpig4w/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rgwlpig4w/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Muon Space** | Software Engineering Intern-Information Systems (Summer 2027) | San Jose, CA | \$40 to \$50/hr | Nov&nbsp;12 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rfsbyw6kb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rfsbyw6kb/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
@@ -887,7 +886,6 @@
 | ↳ | Electrical Systems Integration Intern (Summer 2027) | Mountain View, CA |  | Nov&nbsp;13 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s5zphxn8i/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s5zphxn8i/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **SharkNinja** | Summer 2027: Mechanical Engineering Intern, Ninja (May to August) | Needham, MA | \$27 to \$36/hr | Nov&nbsp;13 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/ritqwdjev/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ritqwdjev/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Bloom Energy** | Electrical Engineering Intern (Masters) 🎓 | San Jose, CA | \$45 to \$50/hr | Nov&nbsp;12 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rkamfy8y0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rkamfy8y0/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Lightmatter** | Electrical Engineering Intern – Summer 2027 | Mountain View, CA (hybrid) | \$43 to \$47/hr | Nov&nbsp;12 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s66ha7pke/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s66ha7pke/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
