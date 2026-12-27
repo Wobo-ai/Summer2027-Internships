@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**929 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 27, 2026, 2:58 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**927 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 27, 2026, 2:58 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (202) · [AI and ML](#ai-and-ml-internships) (174) · [Data](#data-internships) (123) · [Security](#security-internships) (36) · [Product and design](#product-and-design-internships) (63) · [Hardware](#hardware-internships) (253) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (78) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (202) · [AI and ML](#ai-and-ml-internships) (172) · [Data](#data-internships) (123) · [Security](#security-internships) (36) · [Product and design](#product-and-design-internships) (63) · [Hardware](#hardware-internships) (253) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (78) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -394,8 +394,6 @@
 | ↳ | AI Engineering Intern | United States |  | Nov&nbsp;13 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rf08nhl62/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rf08nhl62/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Direct Supply** | AI Engineer Intern | Milwaukee, WI (hybrid) |  | Nov&nbsp;12 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s4aipljag/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s4aipljag/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Bosch** | AI Research Intern – Time Series Foundation Models 🎓 | Sunnyvale, CA | \$55 to \$70/hr | Nov&nbsp;12 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rfzhh85uu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rfzhh85uu/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **SAP IT Business Systeme** | SAP iXp Intern - AI Scientist | Palo Alto, CA |  | Nov&nbsp;12 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rewkj6j7h/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rewkj6j7h/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| ↳ | SAP iXp Intern - Agentic AI Research PhD Associate 🎓 | Palo Alto, CA |  | Nov&nbsp;12 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rewkocpjw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rewkocpjw/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
