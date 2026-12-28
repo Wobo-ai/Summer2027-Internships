@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**904 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 28, 2026, 12:48 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**902 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 28, 2026, 1:46 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (197) · [AI and ML](#ai-and-ml-internships) (170) · [Data](#data-internships) (119) · [Security](#security-internships) (33) · [Product and design](#product-and-design-internships) (62) · [Hardware](#hardware-internships) (247) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (76) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (197) · [AI and ML](#ai-and-ml-internships) (170) · [Data](#data-internships) (119) · [Security](#security-internships) (33) · [Product and design](#product-and-design-internships) (62) · [Hardware](#hardware-internships) (245) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (76) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -810,8 +810,6 @@
 | ↳ | Process Engineering (Assembly) - Summer 2027 | Denver, CO | \$31K to \$46K/yr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/tnboydwjn/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tnboydwjn/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Micron Technology** | INTERN - ATE PROCESS ENGINEER ID1 | Boise, ID |  | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/tserhbmus/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tserhbmus/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **GE Aerospace** | GE Aerospace Research - 2027 Internship: Enterprise Optimization 🎓 | Niskayuna, NY | \$1K to \$2K/wk | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/tnzpu5pc5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tnzpu5pc5/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Trimble** | Mechanical Engineering Intern | Dayton, OH | \$21 to \$27/hr | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/tjb3763zh/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tjb3763zh/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| ↳ | Electrical Engineering Intern | Dayton, OH | \$21 to \$27/hr | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/tjb36zw6w/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tjb36zw6w/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Philips** | Co-op - Advanced Manufacturing Engineer - Plymouth, MN - Summer 2027 | Plymouth, MN | \$26 to \$29/hr | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/tnii6ncho/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tnii6ncho/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Nordson** | Manufacturing Engineer Intern | St. Petersburg, FL +1 |  | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/tlponrjv3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tlponrjv3/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **KLA** | Mechanical Engineering Internship | Milpitas, CA |  | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/tjl7ed2o4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tjl7ed2o4/?utm_source=github&utm_medium=list&utm_campaign=internships) |
