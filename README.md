@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**898 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 28, 2026, 5:38 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**896 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 28, 2026, 5:38 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (197) · [AI and ML](#ai-and-ml-internships) (168) · [Data](#data-internships) (119) · [Security](#security-internships) (33) · [Product and design](#product-and-design-internships) (60) · [Hardware](#hardware-internships) (245) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (76) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (197) · [AI and ML](#ai-and-ml-internships) (168) · [Data](#data-internships) (118) · [Security](#security-internships) (33) · [Product and design](#product-and-design-internships) (60) · [Hardware](#hardware-internships) (244) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (76) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -510,7 +510,6 @@
 | **Lumentum** | Internship - Data Science & Analytics | San Jose, CA | \$28 to \$54/hr | Nov&nbsp;15 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rr6i4yaea/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rr6i4yaea/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Great American Insurance Group** | Predictive Analytics Intern - Summer 2027 | Cincinnati, OH (hybrid) |  | Nov&nbsp;15 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rqgnv795v/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rqgnv795v/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Constellation Brands** | Intern, Data Science | Rochester, NY | \$19 to \$32/hr | Nov&nbsp;15 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rtvli5ibs/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rtvli5ibs/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Nexus One** | Data Engineering Intern | Atlanta, GA (hybrid) |  | Nov&nbsp;13 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s4y75yeh8/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s4y75yeh8/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
@@ -869,7 +868,6 @@
 | ↳ | Mechanical Engineering Intern (Summer 2027) | Mountain View, CA |  | Nov&nbsp;13 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s5zq65une/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s5zq65une/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Hardware Test Engineering Intern (Summer 2027) | Mountain View, CA |  | Nov&nbsp;13 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s5zq3u59t/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s5zq3u59t/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Electrical Systems Integration Intern (Summer 2027) | Mountain View, CA |  | Nov&nbsp;13 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s5zphxn8i/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s5zphxn8i/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **SharkNinja** | Summer 2027: Mechanical Engineering Intern, Ninja (May to August) | Needham, MA | \$27 to \$36/hr | Nov&nbsp;13 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/ritqwdjev/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ritqwdjev/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
