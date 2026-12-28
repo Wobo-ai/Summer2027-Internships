@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**905 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 27, 2026, 3:33 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**904 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 28, 2026, 12:48 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (197) · [AI and ML](#ai-and-ml-internships) (170) · [Data](#data-internships) (119) · [Security](#security-internships) (34) · [Product and design](#product-and-design-internships) (62) · [Hardware](#hardware-internships) (247) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (76) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (197) · [AI and ML](#ai-and-ml-internships) (170) · [Data](#data-internships) (119) · [Security](#security-internships) (33) · [Product and design](#product-and-design-internships) (62) · [Hardware](#hardware-internships) (247) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (76) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -524,7 +524,6 @@
 | **Wavestone** | Internship Summer 2027 - Undergraduate Level (Cybersecurity) | Pittsburgh, PA (hybrid) |  | Dec&nbsp;23 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/wts4eyy75/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wts4eyy75/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Advance Auto Parts** | Cybersecurity Intern | Raleigh, NC |  | Dec&nbsp;22 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/wzi7ygl2t/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wzi7ygl2t/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Faith Technologies, Inc.** | Cybersecurity Internship -Summer 2027 | Menasha, WI (hybrid) |  | Dec&nbsp;21 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/wr8hjo3yc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wr8hjo3yc/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **RTX** | Cyber / Electromagnetic Warfare Research Engineer – Summer 2027 Graduate Intern (Onsite) 🎓 | Cambridge, MA | \$42K to \$88K/yr | Dec&nbsp;19 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/wk46eeouh/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wk46eeouh/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **LEARFIELD** | Cybersecurity & Compliance Intern | Dallas, TX (hybrid) |  | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/w6lu03bpx/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w6lu03bpx/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **The New York Times** | Cybersecurity Intern | New York City, NY | \$20/hr | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/vyv6etola/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vyv6etola/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **PTC** | Onshape Security Engineering Intern (Summer 2027) | Boston, MA | \$32 to \$36/hr | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/w20eymwso/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w20eymwso/?utm_source=github&utm_medium=list&utm_campaign=internships) |
