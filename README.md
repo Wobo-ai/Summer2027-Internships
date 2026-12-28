@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**902 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 28, 2026, 2:50 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**898 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 28, 2026, 3:54 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (197) · [AI and ML](#ai-and-ml-internships) (170) · [Data](#data-internships) (119) · [Security](#security-internships) (33) · [Product and design](#product-and-design-internships) (62) · [Hardware](#hardware-internships) (245) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (76) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (197) · [AI and ML](#ai-and-ml-internships) (168) · [Data](#data-internships) (119) · [Security](#security-internships) (33) · [Product and design](#product-and-design-internships) (60) · [Hardware](#hardware-internships) (245) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (76) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -385,8 +385,6 @@
 | **GlobalFoundries** | AI-Enabled Computational Materials & Device Engineering PhD Intern, (Summer 2027) 🎓 | Malta, NY | \$20 to \$40/hr | Nov&nbsp;15 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rri9u1ybo/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rri9u1ybo/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Constellation Brands** | Intern, Data and AI Enablement | Rochester, NY | \$19 to \$32/hr | Nov&nbsp;15 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rpvtgofi9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rpvtgofi9/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Samsung Semiconductor** | Intern, ML Compiler (Kernel Auto-Tuning) 🎓 | San Jose, CA | \$28 to \$68/hr | Nov&nbsp;13 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rj9ukf5gt/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rj9ukf5gt/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Bask Health** | Machine Learning Engineering Intern | United States |  | Nov&nbsp;13 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rf09asl12/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rf09asl12/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| ↳ | AI Engineering Intern | United States |  | Nov&nbsp;13 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rf08nhl62/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rf08nhl62/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
@@ -620,8 +618,6 @@
 | **Addepar** | Technical Product Management Intern (ADX) - Summer 2027 | New York City, NY | \$39/hr | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rtg470ro9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rtg470ro9/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Samsung** | Technical Product Management Intern ( D2C Shopping Experiences (Mobile & Consumer Electronics) | Mountain View, CA |  | Nov&nbsp;15 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rr61tw3hs/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rr61tw3hs/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Fanatics Collectibles** | Summer 2027 Internship - Product Management Intern | Seattle, WA | \$27/hr | Nov&nbsp;15 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rprs6h3s6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rprs6h3s6/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Bask Health** | UX Writing Intern | United States |  | Nov&nbsp;13 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rf0a70f6g/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rf0a70f6g/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| ↳ | UX Research Intern | United States |  | Nov&nbsp;13 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rf0a28qvd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rf0a28qvd/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
