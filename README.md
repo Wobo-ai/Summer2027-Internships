@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**896 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 28, 2026, 5:38 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**895 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 28, 2026, 12:51 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (197) · [AI and ML](#ai-and-ml-internships) (168) · [Data](#data-internships) (118) · [Security](#security-internships) (33) · [Product and design](#product-and-design-internships) (60) · [Hardware](#hardware-internships) (244) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (76) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (197) · [AI and ML](#ai-and-ml-internships) (168) · [Data](#data-internships) (118) · [Security](#security-internships) (33) · [Product and design](#product-and-design-internships) (60) · [Hardware](#hardware-internships) (244) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (75) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -920,7 +920,6 @@
 | ↳ | Mechanical Engineer Co-op, Atlas Hardware- Head | Waltham, MA | \$32 to \$37/hr | Dec&nbsp;7 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/umehh7wv0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/umehh7wv0/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Boston Dynamics** | Platform Electrical Engineer Co-Op | Waltham, MA | \$32 to \$37/hr | Dec&nbsp;6 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/uh8235kpd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uh8235kpd/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Genesis Global Group** | For-Credit Product Management & Merchandising Intern (Spring 2027) | Princeton, NJ |  | Dec&nbsp;6 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/uaasx9kdw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uaasx9kdw/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Acorn Product Development** | Mechanical Engineer Co-Op - Waltham, MA | Waltham, MA |  | Dec&nbsp;5 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/u3pxtx1mi/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u3pxtx1mi/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Bosch** | Manufacturing Engineering / Operations Co-op - Spring 2027 | Pineville, NC |  | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/u23b6ezgq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u23b6ezgq/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Honeywell** | Data Science Engineer (PhD Coop) | Atlanta, GA |  | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/u1iow4tyt/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u1iow4tyt/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Merck & Co., Inc.** | 2027 Future Talent Program - Data, AI, and Genome Sciences, Cellular model systems, Wet lab-based - Co-op | Cambridge, MA | \$40K to \$111K/yr | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/u3a72zyl3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u3a72zyl3/?utm_source=github&utm_medium=list&utm_campaign=internships) |
