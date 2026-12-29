@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**879 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 29, 2026, 3:45 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**885 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 29, 2026, 3:45 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (197) · [AI and ML](#ai-and-ml-internships) (165) · [Data](#data-internships) (115) · [Security](#security-internships) (33) · [Product and design](#product-and-design-internships) (59) · [Hardware](#hardware-internships) (237) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (73) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (200) · [AI and ML](#ai-and-ml-internships) (165) · [Data](#data-internships) (115) · [Security](#security-internships) (33) · [Product and design](#product-and-design-internships) (59) · [Hardware](#hardware-internships) (240) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (73) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -13,6 +13,9 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Forj Medical** | Systems Engineering Intern - Summer 2027 | Saint Paul, MN |  | Dec&nbsp;29 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/xwxrpjo3j/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xwxrpjo3j/?utm_source=github&utm_medium=list&utm_campaign=internships) |
+| ↳ | Software Engineering Intern - Summer 2027 | Vadnais Heights, MN |  | Dec&nbsp;29 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/xwxrjlzg2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xwxrjlzg2/?utm_source=github&utm_medium=list&utm_campaign=internships) |
+| ↳ | Design Software Engineering Intern - Summer 2027 | Saint Paul, MN |  | Dec&nbsp;29 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/xwxrgcex6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xwxrgcex6/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **SAIC** | Junior Embedded Software Engineer Intern <kbd>clearance</kbd> | Panama City Beach, FL |  | Dec&nbsp;29 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/xvpd6z76v/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xvpd6z76v/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Cologix** | Summer Internship: Solutions Engineering | Denver, CO (remote) |  | Dec&nbsp;28 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/xs2blfya2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xs2blfya2/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Codal** | Full Stack Software Engineer Intern - Summer 2027 Internship | Chicago, IL (hybrid) | \$27 to \$34/hr | Dec&nbsp;28 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/xs2zis5ga/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xs2zis5ga/?utm_source=github&utm_medium=list&utm_campaign=internships) |
@@ -617,6 +620,9 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Forj Medical** | Design Verification Engineering Intern - Summer 2027 | Saint Paul, MN |  | Dec&nbsp;29 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/xwxrl4use/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xwxrl4use/?utm_source=github&utm_medium=list&utm_campaign=internships) |
+| ↳ | Electrical Engineering Intern - Summer 2027 | Saint Paul, MN |  | Dec&nbsp;29 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/xwxrd8sez/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xwxrd8sez/?utm_source=github&utm_medium=list&utm_campaign=internships) |
+| ↳ | Design Mechanical Engineering Intern - Summer 2027 | Saint Paul, MN |  | Dec&nbsp;29 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/xwxrbrg6x/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xwxrbrg6x/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Opportunità nel Gruppo Legrand – Unisciti a noi Carriere** | Mechanical Engineer Intern | Concord, NC | \$19 to \$25/hr | Dec&nbsp;29 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/xrsdhdi87/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xrsdhdi87/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Veolia** | Process Engineering Intern | Minnetonka, MN | \$21 to \$24/hr | Dec&nbsp;28 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/xv19wqc14/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xv19wqc14/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Flowserve** | Manufacturing Engineering Intern | Hastings, NE |  | Dec&nbsp;28 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/xvkqeom9j/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xvkqeom9j/?utm_source=github&utm_medium=list&utm_campaign=internships) |
