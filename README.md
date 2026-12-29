@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**884 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 29, 2026, 3:48 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**889 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 29, 2026, 4:53 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (197) · [AI and ML](#ai-and-ml-internships) (166) · [Data](#data-internships) (115) · [Security](#security-internships) (33) · [Product and design](#product-and-design-internships) (59) · [Hardware](#hardware-internships) (239) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (75) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (199) · [AI and ML](#ai-and-ml-internships) (166) · [Data](#data-internships) (116) · [Security](#security-internships) (33) · [Product and design](#product-and-design-internships) (59) · [Hardware](#hardware-internships) (241) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (75) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -13,7 +13,9 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Cologix** | Summer Internship: Solutions Engineering | Denver, CO (remote) |  | Dec&nbsp;28 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/xs2blfya2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xs2blfya2/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Codal** | Full Stack Software Engineer Intern - Summer 2027 Internship | Chicago, IL (hybrid) | \$27 to \$34/hr | Dec&nbsp;28 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/xs2zis5ga/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xs2zis5ga/?utm_source=github&utm_medium=list&utm_campaign=internships) |
+| **Xpansiv** | DevOps Intern (February- April 2027) | New York City, NY (hybrid) | \$20 to \$25/hr | Dec&nbsp;28 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/xuzct8w6b/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xuzct8w6b/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Our National Conversation** | Software Development Intern | Los Angeles, CA (remote) |  | Dec&nbsp;28 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/xppecqlmn/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xppecqlmn/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Guardant Health** | Software Engineer Intern | Palo Alto, CA (hybrid) |  | Dec&nbsp;23 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/x29rqomge/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/x29rqomge/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **FlexStaff** | Software Engineer Intern, Urology | New Hyde Park, NY |  | Dec&nbsp;23 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/wtnh26j6t/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wtnh26j6t/?utm_source=github&utm_medium=list&utm_campaign=internships) |
@@ -390,6 +392,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Cologix** | Summer Internship: Business Intelligence & Data Analytics | Denver, CO (remote) |  | Dec&nbsp;28 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/xs2bkg1yn/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xs2bkg1yn/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **CareSource** | Workforce Analytics Department Intern | United States |  | Dec&nbsp;27 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/xondflq96/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xondflq96/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **AriensCo** | Data Scientist Intern | WI |  | Dec&nbsp;27 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/xrxx93vc6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xrxx93vc6/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **ConnectPrep** | Data Analyst Internship | Washington, DC |  | Dec&nbsp;26 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/xc3utbc1j/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xc3utbc1j/?utm_source=github&utm_medium=list&utm_campaign=internships) |
@@ -619,6 +622,8 @@
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | **Opportunità nel Gruppo Legrand – Unisciti a noi Carriere** | Mechanical Engineer Intern | Concord, NC | \$19 to \$25/hr | Dec&nbsp;29 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/xrsdhdi87/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xrsdhdi87/?utm_source=github&utm_medium=list&utm_campaign=internships) |
+| **Veolia** | Process Engineering Intern | Minnetonka, MN | \$21 to \$24/hr | Dec&nbsp;28 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/xv19wqc14/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xv19wqc14/?utm_source=github&utm_medium=list&utm_campaign=internships) |
+| **Rennscot MFG** | Subtractive Manufacturing Engineering Co-Op - Summer 2027 | Woburn, MA |  | Dec&nbsp;28 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/xum1futmv/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xum1futmv/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Stantec** | Mechanical Engineering Intern - Buildings (Summer 2027) | Boise, ID +9 |  | Dec&nbsp;28 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/xpmpnbc3c/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xpmpnbc3c/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Electrical Engineering Intern - Buildings (Summer 2027) | Boise, ID +7 |  | Dec&nbsp;28 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/xpmpketos/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xpmpketos/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Powell** | Electrical Engineering Intern | Houston, TX |  | Dec&nbsp;28 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/xpju5nyg7/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xpju5nyg7/?utm_source=github&utm_medium=list&utm_campaign=internships) |
