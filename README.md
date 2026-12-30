@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**886 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 29, 2026, 3:45 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**885 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 29, 2026, 3:45 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (200) · [AI and ML](#ai-and-ml-internships) (165) · [Data](#data-internships) (115) · [Security](#security-internships) (33) · [Product and design](#product-and-design-internships) (59) · [Hardware](#hardware-internships) (241) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (73) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (200) · [AI and ML](#ai-and-ml-internships) (165) · [Data](#data-internships) (115) · [Security](#security-internships) (33) · [Product and design](#product-and-design-internships) (59) · [Hardware](#hardware-internships) (241) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (72) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -940,7 +940,6 @@
 | **bioMérieux** | Machine Learning Co-Op | Durham, NC | \$22/hr | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rseh7v75i/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rseh7v75i/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Bracco** | Manufacturing Engineering Co-op | United States | \$23 to \$25/hr | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s42wxv7ml/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s42wxv7ml/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Gorbel** | Manufacturing Engineer Co-Op | NY | \$23 to \$25/hr | Nov&nbsp;15 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s4ftvq2bj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s4ftvq2bj/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Viavi** | Software Engineering Co-op | Germantown, MD | \$19 to \$35/hr | Nov&nbsp;14 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rqm3dnlnh/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rqm3dnlnh/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
