@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**885 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 30, 2026, 12:49 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**890 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 30, 2026, 1:49 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (202) · [AI and ML](#ai-and-ml-internships) (166) · [Data](#data-internships) (115) · [Security](#security-internships) (33) · [Product and design](#product-and-design-internships) (58) · [Hardware](#hardware-internships) (240) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (71) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (204) · [AI and ML](#ai-and-ml-internships) (166) · [Data](#data-internships) (116) · [Security](#security-internships) (33) · [Product and design](#product-and-design-internships) (58) · [Hardware](#hardware-internships) (241) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (72) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -13,6 +13,8 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Haemonetics** | Internship - DevOps (Hybrid, Boston) | Boston, MA (hybrid) | \$21 to \$36/hr | Dec&nbsp;29 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/y2bgenjsb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/y2bgenjsb/?utm_source=github&utm_medium=list&utm_campaign=internships) |
+| ↳ | Internship - R&D Software Development (Hybrid, Boston) | Boston, MA (hybrid) | \$21 to \$36/hr | Dec&nbsp;29 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/y2bg88ela/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/y2bg88ela/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Forj Medical** | Systems Engineering Intern - Summer 2027 | Saint Paul, MN |  | Dec&nbsp;29 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/xwxrpjo3j/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xwxrpjo3j/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Software Engineering Intern - Summer 2027 | Vadnais Heights, MN |  | Dec&nbsp;29 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/xwxrjlzg2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xwxrjlzg2/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Design Software Engineering Intern - Summer 2027 | Saint Paul, MN |  | Dec&nbsp;29 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/xwxrgcex6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xwxrgcex6/?utm_source=github&utm_medium=list&utm_campaign=internships) |
@@ -395,6 +397,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Haemonetics** | Service Org Analytics Intern (Hybrid, Boston) | Boston, MA (hybrid) | \$21 to \$36/hr | Dec&nbsp;29 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/y2bgdnoxv/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/y2bgdnoxv/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Port Authority of NY & NJ** | Summer Intern, E-ZPass Customer Service & Data Analytics | New York City, NY (hybrid) | \$18 to \$30/hr | Dec&nbsp;29 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/xvnllt91x/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xvnllt91x/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **FedEx Freight** | Intern-Data Scientist | TN | \$25 to \$30/hr | Dec&nbsp;28 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/y0jgcifxt/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/y0jgcifxt/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **BMO Capital Markets** | Regulatory Data Analyst - Summer 2027 (Co-op/Internship) - 10 Weeks | Chicago, IL | \$45K to \$95K/yr | Dec&nbsp;28 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/xyvl2h4l0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xyvl2h4l0/?utm_source=github&utm_medium=list&utm_campaign=internships) |
@@ -623,6 +626,7 @@
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | **Lilac** | Process Engineer Intern – Separation Technologies, Summer 2027 | Berkeley, CA |  | Dec&nbsp;30 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/y1y105zse/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/y1y105zse/?utm_source=github&utm_medium=list&utm_campaign=internships) |
+| **Haemonetics** | Internship - Mechanical Engineering (Hybrid, Boston) | Boston, MA (hybrid) | \$21 to \$36/hr | Dec&nbsp;29 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/y2bg6sj8o/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/y2bg6sj8o/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Forj Medical** | Design Verification Engineering Intern - Summer 2027 | Saint Paul, MN |  | Dec&nbsp;29 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/xwxrl4use/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xwxrl4use/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Electrical Engineering Intern - Summer 2027 | Saint Paul, MN |  | Dec&nbsp;29 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/xwxrd8sez/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xwxrd8sez/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Design Mechanical Engineering Intern - Summer 2027 | Saint Paul, MN |  | Dec&nbsp;29 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/xwxrbrg6x/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xwxrbrg6x/?utm_source=github&utm_medium=list&utm_campaign=internships) |
@@ -869,6 +873,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Technology Service Corporation** | Hardware Engineering Spring Intern <kbd>clearance</kbd> | Plymouth, MA |  | Dec&nbsp;28 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/y2c6mpcs6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/y2c6mpcs6/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Howmet Aerospace** | Intern & Co-op – Electrical / Controls Engineer - Whitehall, MI (2027) | Whitehall, MI |  | Dec&nbsp;28 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/xppcd4us0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xppcd4us0/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Cummins Technicians** | Electronic Systems - Co-Op Positions | Columbus, IN | \$4K to \$5K/mo | Dec&nbsp;24 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/wxr065m06/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wxr065m06/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Moss** | Data Analytics Spring Internship | Fort Lauderdale, FL |  | Dec&nbsp;22 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/wvqvikcgz/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wvqvikcgz/?utm_source=github&utm_medium=list&utm_campaign=internships) |
