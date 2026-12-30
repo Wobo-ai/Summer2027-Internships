@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**886 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 30, 2026, 3:57 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**885 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 30, 2026, 12:49 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (202) · [AI and ML](#ai-and-ml-internships) (166) · [Data](#data-internships) (115) · [Security](#security-internships) (33) · [Product and design](#product-and-design-internships) (58) · [Hardware](#hardware-internships) (241) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (71) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (202) · [AI and ML](#ai-and-ml-internships) (166) · [Data](#data-internships) (115) · [Security](#security-internships) (33) · [Product and design](#product-and-design-internships) (58) · [Hardware](#hardware-internships) (240) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (71) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -651,7 +651,6 @@
 | **AriensCo** | Mechanical Engineer Intern | Brillion, WI |  | Dec&nbsp;22 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/wvqtfct0g/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wvqtfct0g/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Stantec** | Process Engineering Intern - Buildings (Summer 2027) | Boise, ID +1 |  | Dec&nbsp;22 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/wlm3nn5wn/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wlm3nn5wn/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Rio Tinto** | Intern-Mechanical Engineer | Salt Lake City, UT |  | Dec&nbsp;21 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/wqs9bscbq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wqs9bscbq/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Radiance Technologies** | Mechanical Engineer Intern | Huntsville, AL |  | Dec&nbsp;21 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/wwjk9r88h/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wwjk9r88h/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **KLA** | Mechanical Engineering Intern | Milpitas, CA | \$35 to \$47/hr | Dec&nbsp;21 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/wr7xw4zts/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wr7xw4zts/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Hargrove Engineers + Constructors** | Electrical (Instrumentation) Engineering Intern | Baton Rouge, LA |  | Dec&nbsp;21 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/wuhcxks2h/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wuhcxks2h/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Bloom Energy** | System Test Engineering Intern | Fremont, CA | \$46 to \$50/hr | Dec&nbsp;21 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/wrawj9bk9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wrawj9bk9/?utm_source=github&utm_medium=list&utm_campaign=internships) |
