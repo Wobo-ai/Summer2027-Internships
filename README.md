@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**871 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 31, 2026, 3:38 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**870 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 31, 2026, 3:38 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (197) · [AI and ML](#ai-and-ml-internships) (159) · [Data](#data-internships) (114) · [Security](#security-internships) (34) · [Product and design](#product-and-design-internships) (58) · [Hardware](#hardware-internships) (238) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (71) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (197) · [AI and ML](#ai-and-ml-internships) (159) · [Data](#data-internships) (114) · [Security](#security-internships) (34) · [Product and design](#product-and-design-internships) (57) · [Hardware](#hardware-internships) (238) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (71) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -602,7 +602,6 @@
 | **Johnson Controls** | Air Handling Product Management & Engineering Intern | York, PA | \$22 to \$26/hr | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rz5spmlyr/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rz5spmlyr/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Zoox** | UX Designer Intern \[Summer 2027\] | Foster City, CA (hybrid) | \$6K to \$8K/mo | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rte2cq7na/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rte2cq7na/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **SharkNinja** | Summer 2027: HW UX/UI Design Intern (May through August) | Needham, MA | \$26 to \$35/hr | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rt0aforzz/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rt0aforzz/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Addepar** | Technical Product Management Intern (ADX) - Summer 2027 | New York City, NY | \$39/hr | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rtg470ro9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rtg470ro9/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
