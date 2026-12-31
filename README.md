@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**857 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 31, 2026, 2:50 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**856 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 31, 2026, 2:50 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (190) · [AI and ML](#ai-and-ml-internships) (158) · [Data](#data-internships) (113) · [Security](#security-internships) (34) · [Product and design](#product-and-design-internships) (55) · [Hardware](#hardware-internships) (236) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (71) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (189) · [AI and ML](#ai-and-ml-internships) (158) · [Data](#data-internships) (113) · [Security](#security-internships) (34) · [Product and design](#product-and-design-internships) (55) · [Hardware](#hardware-internships) (236) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (71) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -202,7 +202,6 @@
 | ↳ | Systems Engineering Co-op - Open Systems Solutions- Summer/Fall 2027 - Onsite <kbd>clearance</kbd> | Fort Wayne, IN +1 | \$37K to \$82K/yr | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rtt5hegva/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rtt5hegva/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Regal Rexnord** | Application Engineering Co-Op (Summer 2027) | Fort Wayne, IN |  | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/ru7xss382/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ru7xss382/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Lumentum** | Internship - SW Developer Support - Program Management Office | San Jose, CA | \$24 to \$54/hr | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rv66akelw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rv66akelw/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Minitab** | Software Engineering Intern | State College, PA |  | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rtegsut77/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rtegsut77/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
