@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**840 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Jan 1, 2027, 12:36 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**839 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Jan 1, 2027, 1:52 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (185) · [AI and ML](#ai-and-ml-internships) (156) · [Data](#data-internships) (112) · [Security](#security-internships) (33) · [Product and design](#product-and-design-internships) (54) · [Hardware](#hardware-internships) (232) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (68) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (184) · [AI and ML](#ai-and-ml-internships) (156) · [Data](#data-internships) (112) · [Security](#security-internships) (33) · [Product and design](#product-and-design-internships) (54) · [Hardware](#hardware-internships) (232) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (68) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -80,7 +80,6 @@
 | ↳ | SWE Intern, Agentic Robotics - Graduate 🎓 | Santa Clara, CA | \$45 to \$50/hr | Dec&nbsp;15,&nbsp;2026 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/vpf3qw3p5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vpf3qw3p5/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | SWE Intern, Platform | Santa Clara, CA | \$20 to \$25/hr | Dec&nbsp;15,&nbsp;2026 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/vpf3u7bg3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vpf3u7bg3/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Trimble** | Software Product Manager (Summer 2027) | Westminster, CO | \$23 to \$28/hr | Dec&nbsp;15,&nbsp;2026 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/vqfgpyn7m/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vqfgpyn7m/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **RTX** | IMAT Systems Engineering Co-op (Summer/Fall 2027) | Cedar Rapids, IA | \$37K to \$82K/yr | Dec&nbsp;15,&nbsp;2026 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/vtbb5jox6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vtbb5jox6/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **ASI** | Software Engineer Intern (Summer '27) <kbd>clearance</kbd> | Boston, MA |  | Dec&nbsp;15,&nbsp;2026 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/vjh2cr5ic/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vjh2cr5ic/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Skydio** | Camera Systems Engineering Intern - Summer 2027 | San Mateo, CA (hybrid) | \$47 to \$70/hr | Dec&nbsp;14,&nbsp;2026 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/vjnzp1hh8/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vjnzp1hh8/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Wireless Software Engineer Intern - Summer 2027 | San Mateo, CA (hybrid) | \$47 to \$70/hr | Dec&nbsp;14,&nbsp;2026 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/vdu51cwxi/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vdu51cwxi/?utm_source=github&utm_medium=list&utm_campaign=internships) |
