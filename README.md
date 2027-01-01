@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**845 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 31, 2026, 2:50 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**843 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 31, 2026, 2:50 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (185) · [AI and ML](#ai-and-ml-internships) (156) · [Data](#data-internships) (112) · [Security](#security-internships) (33) · [Product and design](#product-and-design-internships) (54) · [Hardware](#hardware-internships) (235) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (70) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (185) · [AI and ML](#ai-and-ml-internships) (156) · [Data](#data-internships) (112) · [Security](#security-internships) (33) · [Product and design](#product-and-design-internships) (54) · [Hardware](#hardware-internships) (233) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (70) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -821,8 +821,6 @@
 | **Ralliant** | Hardware Verification Engineer Co-op (Summer 2027) | Solon, OH |  | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rsu42rb8k/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rsu42rb8k/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Forterra** | 2027 Intern - Mechanical Engineer | Clarksburg, MD |  | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rs885ql0s/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rs885ql0s/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | 2027 Intern - Electrical Engineer | Clarksburg, MD |  | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rs8848gi6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rs8848gi6/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **The American Housing Corporation** | Manufacturing Engineering Internship (Summer 2027) | Austin, TX |  | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s4pkn29no/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s4pkn29no/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| ↳ | Mechanical Engineering Internship (Summer 2027) | Austin, TX |  | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s4pkomqg0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s4pkomqg0/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
