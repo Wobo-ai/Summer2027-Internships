@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**835 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Jan 1, 2027, 1:49 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**835 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Jan 1, 2027, 2:15 pm ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (181) · [AI and ML](#ai-and-ml-internships) (152) · [Data](#data-internships) (114) · [Security](#security-internships) (33) · [Product and design](#product-and-design-internships) (56) · [Hardware](#hardware-internships) (230) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (69) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (182) · [AI and ML](#ai-and-ml-internships) (151) · [Data](#data-internships) (114) · [Security](#security-internships) (33) · [Product and design](#product-and-design-internships) (56) · [Hardware](#hardware-internships) (230) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (69) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -14,6 +14,7 @@
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | **Church** | 2027 Software Engineer Technical Intern (May and August hires) | Riverton, UT (hybrid) |  | Jan&nbsp;1 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/yakeulr2o/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/yakeulr2o/?utm_source=github&utm_medium=list&utm_campaign=internships) |
+| **TTM Technologies** | Front End Engineering Apprentice - 1st Shift | Santa Ana, CA | \$38K to \$61K/yr | Dec&nbsp;30,&nbsp;2026 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/yg98u6ehg/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/yg98u6ehg/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Woven by Toyota** | Software Engineer, Full Stack (Internship) | Ann Arbor, MI (hybrid) |  | Dec&nbsp;30,&nbsp;2026 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/y8v3j3739/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/y8v3j3739/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Moog** | Intern, Software Engineering | Torrance, CA | \$29 to \$34/hr | Dec&nbsp;29,&nbsp;2026 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/y63rmnlwn/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/y63rmnlwn/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Haemonetics** | Internship - DevOps (Hybrid, Boston) | Boston, MA (hybrid) | \$21 to \$36/hr | Dec&nbsp;29,&nbsp;2026 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/y2bgenjsb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/y2bgenjsb/?utm_source=github&utm_medium=list&utm_campaign=internships) |
@@ -352,7 +353,6 @@
 | ↳ | AI/ML Software Engineer Graduate Intern - AI/CAD Integration | Atlanta, GA |  | Nov&nbsp;18,&nbsp;2026 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rvgkr2da3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rvgkr2da3/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Revelyst** | IT (Business Intelligence) AI Process Innovation Intern | Irvine, CA | \$35/hr | Nov&nbsp;17,&nbsp;2026 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s4d3wge63/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s4d3wge63/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **HUB International** | AI Product Analyst Intern | Chicago, IL | \$22/hr | Nov&nbsp;17,&nbsp;2026 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/ryl6ir37h/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ryl6ir37h/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Anduril Industries** | 2027 Machine Learning Engineer Intern | Santa Ana, CA | \$42 to \$60/hr | Nov&nbsp;17,&nbsp;2026 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rxi5lnb8r/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rxi5lnb8r/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
