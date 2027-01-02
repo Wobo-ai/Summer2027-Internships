@@ -1,11 +1,11 @@
 # <a href="#software-internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Summer 2027 Tech Internships by Wobo" src="assets/banner.png"></picture></a>
 
-**821 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Jan 2, 2027, 2:50 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
+**815 open Summer 2027 tech internships in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Jan 2, 2027, 3:02 am ET). For each role, **View job** opens the job on Intern Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=internships&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#software-internships) (180) · [AI and ML](#ai-and-ml-internships) (147) · [Data](#data-internships) (113) · [Security](#security-internships) (33) · [Product and design](#product-and-design-internships) (55) · [Hardware](#hardware-internships) (225) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (68) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#software-internships) (178) · [AI and ML](#ai-and-ml-internships) (146) · [Data](#data-internships) (113) · [Security](#security-internships) (33) · [Product and design](#product-and-design-internships) (55) · [Hardware](#hardware-internships) (222) · [Fall, winter, spring and co-op](#fall-winter-spring-and-co-op-internships) (68) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -191,8 +191,6 @@
 | **Atalanta** | Forward Deployed Engineer Intern <kbd>clearance</kbd> | Washington, DC | \$100K to \$150K/yr | Nov&nbsp;18,&nbsp;2026 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s521rwa3g/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s521rwa3g/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Anduril Industries** | 2027 Business Systems Engineer Intern | Costa Mesa, CA | \$28 to \$40/hr | Nov&nbsp;18,&nbsp;2026 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rxi5kfi17/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rxi5kfi17/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Galaxy** | 2027 Site Reliability Engineer Intern-Afton, Texas | Afton, TX |  | Nov&nbsp;18,&nbsp;2026 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s65neo0ae/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s65neo0ae/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Bask Health** | Solutions Engineering Intern | Remote (US) |  | Nov&nbsp;18,&nbsp;2026 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rwr1qixa5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rwr1qixa5/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Texas Instruments** | Systems Engineering Intern - Power 🎓 | Dallas, TX |  | Nov&nbsp;18,&nbsp;2026 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rwomzai7r/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rwomzai7r/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
@@ -346,7 +344,6 @@
 | **Great American Insurance Group** | Desktop AI Intern - Summer 2027 | Cincinnati, OH (hybrid) |  | Nov&nbsp;19,&nbsp;2026 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/ses44nfkv/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ses44nfkv/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Schnucks** | 2027 Data Science - Generative AI Internship 🎓 | St. Louis, MO (hybrid) |  | Nov&nbsp;18,&nbsp;2026 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s9qq44kc3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s9qq44kc3/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **Crusoe** | AI Applied Research PhD Intern, Summer 2027 🎓 | San Francisco, CA | \$80/hr | Nov&nbsp;18,&nbsp;2026 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s0j5pvvag/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s0j5pvvag/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Nabors** | Intern - AI Center of Excellence | Houston, TX |  | Nov&nbsp;18,&nbsp;2026 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rwr9pjcar/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rwr9pjcar/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
@@ -798,9 +795,6 @@
 | **Cummins** | EATON - Mechanical Engineering Internship (ECJV) | Galesburg, MI |  | Nov&nbsp;18,&nbsp;2026 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rxtow7ubs/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rxtow7ubs/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | **DLR Group** | Mechanical Engineering Intern \| Summer 2027 | Chicago, IL +6 | \$20 to \$26/hr | Nov&nbsp;18,&nbsp;2026 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s65w617i5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s65w617i5/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | ↳ | Electrical Engineering Intern \| Summer 2027 | Chicago, IL +2 | \$20 to \$26/hr | Nov&nbsp;18,&nbsp;2026 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/s65w5rs5t/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s65w5rs5t/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Facllc** | Electrical Engineer Intern | San Francisco, CA +13 |  | Nov&nbsp;18,&nbsp;2026 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rwsdgcdg2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rwsdgcdg2/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| **Nabors** | Intern - Electrical Engineering (Nabors) | Houston, TX |  | Nov&nbsp;18,&nbsp;2026 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rwr9szhi1/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rwr9szhi1/?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| ↳ | Intern - Mechanical Engineering (Nabors) | Houston, TX |  | Nov&nbsp;18,&nbsp;2026 | [![View job](assets/v.svg)](https://www.internjoblist.com/job/rwr9qj7fz/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rwr9qj7fz/?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
 [Back to sections](#sections)
 
